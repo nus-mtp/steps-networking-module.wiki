@@ -84,7 +84,7 @@
 
 #### V
 
->
+> VIPs: These are attendees to an Event whom has been classified as noteworthy. Examples include Alumni and Industry Representatives.
 
 #### W 
 
