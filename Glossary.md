@@ -1,6 +1,6 @@
 #### A
 
->
+> * Attendee: Anyone who is attending the event and is registered.
 
 #### B
 
