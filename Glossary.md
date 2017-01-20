@@ -16,7 +16,7 @@
 
 #### E
 
-> Event: An activity involving many gathered people at a specified date and a specified location.
+> * Event: An activity involving many gathered people at a specified date and a specified location.
 
 #### F
 
@@ -52,7 +52,7 @@
 
 #### N
 
-> Non-VIPs: A registered, normal attendee to an Event.
+> * Non-VIPs: A registered, normal attendee to an Event.
 
 #### O
 
@@ -84,7 +84,7 @@
 
 #### V
 
-> VIPs: These are attendees to an Event whom has been classified as noteworthy. Examples include Alumni and Industry Representatives.
+> * VIPs: These are attendees to an Event whom has been classified as noteworthy. Examples include Alumni and Industry Representatives.
 
 #### W 
 
