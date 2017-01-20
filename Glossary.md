@@ -8,7 +8,7 @@
 
 #### C
 
->
+> * CRUD: Create Read Update Delete
 
 #### D
 
