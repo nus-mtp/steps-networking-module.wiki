@@ -1,6 +1,6 @@
 #### A
 
-> * Attendee: Anyone who is attending an event.
+> * Attendee: Anyone who has RSVP-ed to a specific Event.
 
 #### B
 
