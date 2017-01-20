@@ -52,7 +52,7 @@
 
 #### N
 
-> Non-VIPs: A registered, regular attendee to an event.
+> Non-VIPs: A registered, normal attendee to an Event.
 
 #### O
 
