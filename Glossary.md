@@ -90,7 +90,7 @@
 #### W 
 
 > * Weekly Triple A: A weekly session where Professor Anand is consulted in a "**A**sk **A**n**a**nd" session regarding project details
-> * Weekly Hexatruple A: A weekly session where Professor Anand and Adam is consulted in a "**A**sk **A**n**a*nd **a*nd **A**d**a*m" session regarding project details
+> * Weekly Hexatruple A: A weekly session where Professor Anand and Adam is consulted in a "**A**sk **A**n**a*nd **a**nd **A**d**a**m" session regarding project details
 
 #### X 
 
