@@ -89,7 +89,8 @@
 
 #### W 
 
->
+> * Weekly AAA: A weekly session where Professor Anand is consulted in a "Ask AnAnd" session regarding project details
+> * Weekly AAAAA: A weekly session where Professor Anand and Adam is consulted in a "Ask AnAnd And Adam" session regarding project details
 
 #### X 
 
