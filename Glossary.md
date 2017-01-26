@@ -17,7 +17,7 @@
 
 #### E
 
-> * Event: An activity involving many gathered people at a specified date and a specified location.
+> * Event: An occasion involving many gathered people at a specified date and a specified location.
 
 #### F
 
