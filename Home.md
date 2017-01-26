@@ -1,1 +1,1 @@
-Welcome to the steps-networking-module wiki!
+Welcome to the Steps-Networking-Module wiki!
