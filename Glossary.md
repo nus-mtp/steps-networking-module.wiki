@@ -1,5 +1,6 @@
 #### A
 
+> * Activity: A sub-Event (e.g Project Showcase).
 > * Attendee: Anyone who has RSVP-ed to a specific Event.
 
 #### B
@@ -24,7 +25,7 @@
 
 #### G
 
->
+> * Guest: Someone who is attending an Event but not leading an activity within the Event.
 
 #### H
 
@@ -52,7 +53,7 @@
 
 #### N
 
-> * Non-VIPs: A registered, normal attendee to an Event.
+> 
 
 #### O
 
@@ -60,7 +61,7 @@
 
 #### P
 
->
+> * Participant: Someone who is leading an activity within the Event.
 
 #### Q
 
@@ -84,7 +85,7 @@
 
 #### V
 
-> * VIPs: These are outside attendees to an Event whom has been classified as noteworthy for that Event. Examples include Alumni and Industry Representatives.
+> 
 
 #### W 
 
