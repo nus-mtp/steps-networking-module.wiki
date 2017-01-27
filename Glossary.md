@@ -1,6 +1,6 @@
 #### A
 
-> * Activity: A sub-Event (e.g Project Showcase that happens within an Event).
+> * Activity: An occasion that happens within an Event (e.g a project showcase held at an Event).
 > * Attendee: Anyone who has registered their attendance to an Event.
 
 #### B
@@ -69,7 +69,7 @@
 
 #### R
 
-> * Reason: The Reason why an Attendee is going to / participating in an Event.
+> * Reason: The interest of an Attendee in going to / participating in an Event.
 
 #### S
 
