@@ -1,1 +1,1 @@
-![STePs ER Diagram](steps-networking-module/documentation/ER Diagram.png)
+![STePs ER Diagram](https://github.com/nus-mtp/steps-networking-module/blob/master/documentation/ER%20Diagram.png)
