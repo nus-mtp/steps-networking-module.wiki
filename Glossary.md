@@ -1,7 +1,7 @@
 #### A
 
-> * Activity: A sub-Event (e.g Project Showcase).
-> * Attendee: Anyone who has RSVP-ed to a specific Event.
+> * Activity: A sub-Event (e.g Project Showcase that happens within an Event).
+> * Attendee: Anyone who has registered their attendance to a specific Event.
 
 #### B
 
@@ -25,7 +25,7 @@
 
 #### G
 
-> * Guest: Someone who is attending an Event but not leading an activity within the Event.
+> * Guest: Someone who is attending an Event but not leading an Activity within the Event.
 
 #### H
 
@@ -61,7 +61,7 @@
 
 #### P
 
-> * Participant: Someone who is leading an activity within the Event.
+> * Participant: Someone who is leading an Activity within the Event.
 
 #### Q
 
@@ -89,8 +89,8 @@
 
 #### W 
 
-> * Weekly Triple A: A weekly session where Professor Anand is consulted in a "**A**sk **A**n**A**nd" session regarding project details
-> * Weekly Hexatruple A: A weekly session where Professor Anand and Adam are consulted in a "**A**sk **A**n**A**nd **A**nd **A**d**A**m" session regarding project details
+> * Weekly Triple A: A weekly consultation session where Professor Anand is consulted in a "**A**sk **A**n**A**nd" session regarding project details.
+> * Weekly Hexatruple A: A weekly consultation session where Professor Anand and Adam are consulted in a "**A**sk **A**n**A**nd **A**nd **A**d**A**m" session regarding project details.
 
 #### X 
 
