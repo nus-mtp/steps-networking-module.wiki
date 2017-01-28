@@ -69,7 +69,7 @@
 
 #### R
 
-> * Reason: The interest of an Attendee in going to / participating in an Event.
+> * Reason: The interest of an Attendee in going to / leading an Activity within an Event.
 
 #### S
 
