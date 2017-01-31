@@ -1,6 +1,5 @@
 #### A
 
-> * Activity: An occasion that happens within an Event (e.g a project showcase held at an Event).
 > * Attendee: Anyone who has registered their attendance to an Event.
 
 #### B
@@ -18,6 +17,7 @@
 #### E
 
 > * Event: An occasion involving many gathered people at a specified date and a specified location.
+> * Exhibition: An occasion that happens within an Event (e.g a project showcase held at an Event).
 
 #### F
 
@@ -25,7 +25,7 @@
 
 #### G
 
-> * Guest: Someone who is attending an Event but not leading an Activity within the Event.
+> * Guest: Someone who is attending an Event but not leading an Exhibition within the Event.
 
 #### H
 
@@ -61,7 +61,7 @@
 
 #### P
 
-> * Participant: Someone who is leading an Activity within the Event.
+> * Participant: Someone who is leading an Exhibition within the Event.
 
 #### Q
 
@@ -69,7 +69,7 @@
 
 #### R
 
-> * Reason: The interest of an Attendee in going to / leading an Activity within an Event.
+> * Reason: The interest of an Attendee in going to / leading an Exhibition within an Event.
 
 #### S
 
