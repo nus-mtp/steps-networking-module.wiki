@@ -3,6 +3,10 @@
 # Week 4 Tuesday
 
 > 1. Finalize UI Layout.
+>     a. @Sean: Event, Profile Page
+>     b. @Darryl: Event Layout Page
+>     c. @Jean: 
+>     d. @Eric: Profile, PM, and Password Page
 > 2. Decide on High Level Software Architecture of Project.
 > 3. Fully import all User Stories into the Software Requirements (Admin-Related).
 
