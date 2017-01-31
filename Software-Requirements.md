@@ -8,3 +8,8 @@ Users are to indicate their Reasons for attending an Event.
 Prof Anand has indicated that the main feature of the platform should be to empower 
 Exhibitors in garnering interest and support for their Projects (Exhibitions) and their work in general.
 Examples include finding collaborators, advisors, investors, companies, and even jobs / internships.
+
+## Functional Requirements 
+
+
+## Non Functional Requirements
