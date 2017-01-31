@@ -13,3 +13,5 @@ Examples include finding collaborators, advisors, investors, companies, and even
 
 
 ## Non Functional Requirements
+
+Security Features such as authentication and validation are non-existent in STePs.
