@@ -1,7 +1,7 @@
 ## The Goal of the Project
 
 To create a Platform to allow Networking between any user in a given Event (STePs can be one such Event).
-Users are to indicate their Reasons for attending the Event.
+Users are to indicate their Reasons for attending an Event.
 
 ## Requirement Gathering Process
 
