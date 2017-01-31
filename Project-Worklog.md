@@ -1,8 +1,14 @@
 ***
 
+# Week 4 Tuesday
+
+> 1. Finalize UI Layout.
+> 2. Decide on High Level Software Architecture of Project.
+> 3. Fully import all User Stories into the Issue Tracker (Admin-Related).
+
 # End of Week 3
 
-> 1. Draft UI Layout.
+> 1. ~~Draft UI Layout.~~
 > 2. Decide on High Level Software Architecture of Project.
 > 3. Fully import all User Stories into the Issue Tracker (Admin-Related).
 
