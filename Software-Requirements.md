@@ -20,7 +20,7 @@ This should be done by some form of Interest Matching in our system.
 3. As a user, I want to be able to logout so that I can resume my work another time.  
 4. As a user, I want to view the event details so that I am informed about the nature of the event.  
 5. As a user, I want to view the full project listing of the event so that I can have an insight of what the event is about.  
-6. As a user, I want to be able to view the full description of a particular project so that I am clear on what the project is about and who are the geniuses behind it.
+6. As a user, I want to be able to view the full description of a particular project so that I am clear on what the project is about and who are the geniuses behind it.  
 7. As a user, I want to view the names of all the attendees of the event so that I can prepare my networking needs.  
 8. As a user, I want to have a history record so that I can keep record of my past projects/attendance.  
 9. As a user, I want to be able to delete any projects/attendance records from my profile.  
