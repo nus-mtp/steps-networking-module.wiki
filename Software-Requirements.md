@@ -15,6 +15,7 @@ This should be done by some form of Interest Matching in our system.
 ## Functional Requirements 
 
 **Users**  
+
 1. As a first time user, I want to be able to create my profile so that my credentials can be used for easier navigation.  
 2. As a user, I want to be able to login so that I can access my profile.  
 3. As a user, I want to be able to logout so that I can resume my work another time.  
