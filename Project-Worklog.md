@@ -2,7 +2,7 @@
 
 # Mid Week 4 Thursday
 
-1. @Sean: Digitize Architecture and Put in User Guide.
+1. @Sean: Digitize Architecture and Put in Developer Guide.
 2. @Adam: Review and Redefine User Stories and Issues if necessary.
 3. @Darryl: Clean up Github Issues.
 4. @Jean: Add Matches, Tags, and Admin Views to mockup UI.
