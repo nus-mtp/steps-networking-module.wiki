@@ -1,6 +1,6 @@
 ***
 
-# Mid Week Thursday
+# Mid Week 4 Thursday
 
 1. @Sean: Digitize Architecture and Put in User Guide.
 2. @Adam: Review and Redefine User Stories and Issues if necessary.
