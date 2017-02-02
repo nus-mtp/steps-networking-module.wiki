@@ -2,18 +2,18 @@
 
 # Mid Week 4 Thursday
 
-1. @Sean: Digitize Architecture and put in Developer Guide.
+1. @Sean-Tay: Digitize Architecture and put in Developer Guide.
 2. @Adam: Review and Redefine User Stories and Issues if necessary.
 3. @Darryl: Clean up Github Issues.
 4. @Jean: Add Matches, Tags, and Admin Views to mockup UI.
 5. @Eric: Setup base build for Github Repo.
-6. @Jean @Sean: Finish up React Part 2.
+6. @Jean @Sean-Tay: Finish up React Part 2.
 7. @Adam: Create Short-Term Milestones.
 
 # Mid Week 4 Tuesday
 
 > 1. Finalize UI Layout.
->   * ~~@Sean: Event, Profile Page~~
+>   * ~~@Sean-Tay: Event, Profile Page~~
 >   * ~~@Darryl: Event Layout Page~~
 >   * ~~@Jean: Home Page~~
 >   * ~~@Eric: Profile, PM, and Password Page~~
