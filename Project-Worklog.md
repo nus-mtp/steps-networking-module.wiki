@@ -4,8 +4,8 @@
 
 1. @Sean-Tay: Digitize Architecture and put in Developer Guide.
 2. @Adam: Review and Redefine User Stories and Issues if necessary.
-3. @Darryl: Clean up Github Issues.
-4. @Jean: Add Matches, Tags, and Admin Views to mockup UI.
+3. @Vylantze: Clean up Github Issues.
+4. @JeanKoh: Add Matches, Tags, and Admin Views to mockup UI.
 5. @ycewe: Setup base build for Github Repo.
 6. @JeanKoh @Sean-Tay: Finish up React Part 2.
 7. @Adam: Create Short-Term Milestones.
@@ -14,7 +14,7 @@
 
 > 1. Finalize UI Layout.
 >   * ~~@Sean-Tay: Event, Profile Page~~
->   * ~~@Darryl: Event Layout Page~~
+>   * ~~@Vylantze: Event Layout Page~~
 >   * ~~@JeanKoh: Home Page~~
 >   * ~~@ycewe: Profile, PM, and Password Page~~
 > 2. Decide on High Level Software Architecture of Project.
