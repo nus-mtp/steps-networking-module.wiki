@@ -3,12 +3,12 @@
 # Mid Week 4 Tuesday
 
 > 1. Finalize UI Layout.
->   * @Sean: Event, Profile Page
->   * @Darryl: Event Layout Page
->   * @Jean: Home Page
->   * @Eric: Profile, PM, and Password Page
+>   * ~~ @Sean: Event, Profile Page ~~
+>   * ~~ @Darryl: Event Layout Page ~~
+>   * ~~ @Jean: Home Page ~~
+>   * ~~ @Eric: Profile, PM, and Password Page ~~
 > 2. Decide on High Level Software Architecture of Project.
-> 3. @Adam: Fully import all User Stories into the Software Requirements.
+> 3. ~~ @Adam: Fully import all User Stories into the Software Requirements. ~~
 
 # End of Week 3 Friday
 
