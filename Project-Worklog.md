@@ -3,12 +3,12 @@
 # Mid Week 4 Thursday
 
 1. @Sean-Tay: Digitize Architecture and put in Developer Guide.
-2. @Adam: Review and Redefine User Stories and Issues if necessary.
+2. @Muhammad-Adam: Review and Redefine User Stories and Issues if necessary.
 3. @Vylantze: Clean up Github Issues.
 4. @JeanKoh: Add Matches, Tags, and Admin Views to mockup UI.
 5. @ycewe: Setup base build for Github Repo.
 6. @JeanKoh @Sean-Tay: Finish up React Part 2.
-7. @Adam: Create Short-Term Milestones.
+7. @Muhammad-Adam: Create Short-Term Milestones.
 
 # Mid Week 4 Tuesday
 
@@ -18,7 +18,7 @@
 >   * ~~@JeanKoh: Home Page~~
 >   * ~~@ycewe: Profile, PM, and Password Page~~
 > 2. Decide on High Level Software Architecture of Project.
-> 3. ~~@Adam: Fully import all User Stories into the Software Requirements.~~
+> 3. ~~@Muhammad-Adam: Fully import all User Stories into the Software Requirements.~~
 
 # End of Week 3 Friday
 
