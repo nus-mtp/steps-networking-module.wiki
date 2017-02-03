@@ -1,8 +1,10 @@
+## Directory Map in development (after npm install)
 ```
 ├── app
 │   ├── index.html
 │   ├── app.js
 │   ├── components
+│   ├── dist
 │   ├── database
 │   ├── resources
 │   │   ├── images
