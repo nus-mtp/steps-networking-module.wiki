@@ -1,5 +1,6 @@
 #### A
 
+> * Active User: A User who is not blocked, banned or deleted from the system. (Also see User below)
 > * Attendee: Anyone who has registered their attendance to an Event.
 
 #### B
@@ -81,7 +82,7 @@
 
 #### U
 
-> * User: Anyone who is not an Admin. Either Guest or Exhibitor.
+> * User: Anyone who is not an Admin. Either Guest or Exhibitor. (ALso see Active User above)
 
 #### V
 
