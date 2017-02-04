@@ -81,7 +81,7 @@
 
 #### U
 
->
+> * User: Anyone who is not an Admin. Either Guest or Exhibitor.
 
 #### V
 
