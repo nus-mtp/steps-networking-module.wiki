@@ -1,0 +1,1 @@
+![Architecture Diagram](https://github.com/nus-mtp/steps-networking-module/blob/master/documentation/Architecture%20Diagram.png)
