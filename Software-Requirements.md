@@ -13,8 +13,9 @@ Such situations include finding collaborators, advisors, investors, companies, a
 This should be done by some form of Interest Matching in our system.
 
 ## Functional Requirements 
+A functional requirement describes what a software system should do.
 
-**Users**  
+**Users***  
 
 1. As a first time user, I want to be able to create my profile so that my credentials can be used for easier navigation.  
 2. As a user, I want to be able to login so that I can access my profile.  
@@ -29,8 +30,23 @@ This should be done by some form of Interest Matching in our system.
 11. As a user, I want to be notified when other attendees are PMing me so that I am not required to check my inbox frequently.  
 12. As a user, I want to be able to see ONLY those projects I may have interest in.  
 13. As a user, I want to be able to edit my preference so that in case I have other reasons to attend.  
-14. As a user, I want to link my external project/portfolios so other attendees can view them.
+14. As a user, I want to link my external project/portfolios so other attendees can view them.  
+
+**Exhibitors***  
+
+1. As an exhibitor, I want to be able to edit my project page so that I can add details about my project to the page.  
+2. As an exhibitor, I want to have my name automatically listed under my project so that people who view my project know that I participated in the project even if I have not edited my project page before.  
+3. As an exhibitor, I want the module to be automatically listed in the project so that I can remember under which module I did my project under.  
+4. As an exhibitor, I want my project’s location to be automatically listed in a layout of the event venue so that people can find my project during the event itself (and I can find my own project venue).  
+5. As an exhibitor, I want my project page to have a comment section so that people who participate in the event can share their thoughts on my project.  
+6. As an exhibitor, I want my project page to have a picture and video section so that I can show visitors media on my project.  
+7. As an exhibitor, I want my project page to link to my project page’s Github/official website so that I can lead users to a place to download/get more information about my project.  
+8. As an exhibitor, I want my project page to have related projects listed so that my visitors can reach my page through a related project.  
+
+***Note that "Exhibitors" group is an add-on of "Users" group (Exhibitors can do what Users can do but not vice versa).**  
 
 ## Non Functional Requirements
 
-Security Features such as authentication and validation are non-existent in STePs.
+Security Features such as authentication and validation are non-existent in STePs.  
+The website has to be fast and responsive to minimize users waiting time.  
+
