@@ -23,7 +23,7 @@ A functional requirement describes what a software system should do.
 4. As a user, I want to view the event details so that I am informed about the nature of the event.  
 5. As a user, I want to view the full exhibition listing of the event so that I can have an insight of what the event is about.  
 6. As a user, I want to be able to view the full description of a particular exhibition so that I am clear on what the exhibition is about and who are the geniuses behind it.  
-7. As a user, I want to view the names of all the attendees of the event so that I can prepare my networking needs.  
+7. As a user, I want to view the profiles of all the attendees of the event so that I can prepare my networking needs.  
 8. As a user, I want to have a history record so that I can keep track of my past attendance.  
 9. As a user, I want to be able to delete any attendance records from my profile.  
 10. As a user, I want to be able to PM other users so that I am able to expand my network.  
