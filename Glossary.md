@@ -63,7 +63,7 @@
 
 #### P
 
-> * Participant: Someone who is leading an Exhibition within the Event.
+> 
 
 #### Q
 
