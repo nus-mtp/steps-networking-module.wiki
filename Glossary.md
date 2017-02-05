@@ -19,6 +19,7 @@
 
 > * Event: An occasion involving many gathered people at a specified date and a specified location.
 > * Exhibition: An occasion that happens within an Event (e.g a project showcase held at an Event).
+> * Exhibitor: Someone who is participating (leading) an Exhibition at an Event. Cannot be a Guest of the aforementioned Event.
 
 #### F
 
@@ -26,7 +27,7 @@
 
 #### G
 
-> * Guest: Someone who is attending an Event but not leading an Exhibition within the Event.
+> * Guest: Someone who is attending an Event but not participating (leading) an Exhibition within the Event.
 
 #### H
 
