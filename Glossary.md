@@ -82,7 +82,7 @@
 
 #### U
 
-> * User: Anyone who is not an Admin. Either Guest or Exhibitor. (ALso see Active User above)
+> * User: Anyone who is not an Admin. Either Guest or Exhibitor. (Also see Active User above)
 
 #### V
 
