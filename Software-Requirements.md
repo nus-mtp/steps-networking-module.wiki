@@ -43,7 +43,7 @@ A functional requirement describes what a software system should do.
 7. As an exhibitor, I want my project page to link to my project page’s Github/official website so that I can lead users to a place to download/get more information about my project.  
 8. As an exhibitor, I want my project page to have related projects listed so that my visitors can reach my page through a related project.  
 
-***Note that "Exhibitors" group is an add-on of "Users" group (Exhibitors can do what Users can do but not vice versa).**  
+**Note that "Exhibitors" group is an add-on of "Users" group (Exhibitors can do what Users can do but not vice versa).*  
 
 ## Non Functional Requirements
 
