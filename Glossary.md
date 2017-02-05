@@ -63,7 +63,7 @@
 
 #### P
 
-> 
+> * PM: Private Message.
 
 #### Q
 
