@@ -27,7 +27,7 @@
 
 #### G
 
-> * Guest: Someone who is attending an Event but not participating (leading) an Exhibition within the Event.
+> * Guest: Someone who is visiting an Event but not participating (leading) an Exhibition within the Event.
 
 #### H
 
