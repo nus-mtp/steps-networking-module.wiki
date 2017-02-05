@@ -4,9 +4,9 @@
 
 > 1. [Sean](https://github.com/Sean-Tay) - Digitize Architecture and put in Developer Guide.
 > 2. [Adam](https://github.com/Muhammad-Adam) - Review and Redefine User Stories and Issues if necessary.
-> 3. [Darryl](https://github.com/Vylantze) - Clean up Github Issues.
+> 3. ~~[Darryl](https://github.com/Vylantze) - Clean up Github Issues.~~
 > 4. [Jean](https://github.com/JeanKoh) - Add Matches, Tags, and Admin Views to mockup UI.
-> 5. [Eric](https://github.com/ycewe) - Setup base build for Github Repo.
+> 5. ~~[Eric](https://github.com/ycewe) - Setup base build for Github Repo.~~
 > 6. [Jean](https://github.com/JeanKoh) [Sean](https://github.com/Sean-Tay) - Finish up React Part 2.
 > 7. [Adam](https://github.com/Muhammad-Adam) - Create Short-Term Milestones.
 
