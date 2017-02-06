@@ -9,6 +9,7 @@
 > 5. ~~[Eric](https://github.com/ycewe) - Setup base build for Github Repo.~~
 > 6. [Jean](https://github.com/JeanKoh) [Sean](https://github.com/Sean-Tay) - Finish up React Part 2.
 > 7. [Adam](https://github.com/Muhammad-Adam) - Create Short-Term Milestones.
+> 8. Add Travis and Heroku integration to Repo.
 
 # Mid Week 4 Tuesday
 
@@ -17,7 +18,7 @@
 >   * ~~[Darryl](https://github.com/Vylantze) - Event Layout Page~~
 >   * ~~[Jean](https://github.com/JeanKoh) - Home Page~~
 >   * ~~[Eric](https://github.com/ycewe) - Profile, PM, and Password Page~~
-> 2. Decide on High Level Software Architecture of Project.
+> 2. ~~Decide on High Level Software Architecture of Project.~~
 > 3. ~~[Adam](https://github.com/Muhammad-Adam) - Fully import all User Stories into the Software Requirements.~~
 
 # End of Week 3 Friday
