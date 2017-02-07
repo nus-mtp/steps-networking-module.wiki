@@ -15,7 +15,7 @@
 > 3. ~~[Darryl](https://github.com/Vylantze) - Clean up Github Issues.~~
 > 4. ~~[Jean](https://github.com/JeanKoh) - Add Matches, Tags, and Admin Views to mockup UI.~~
 > 5. ~~[Eric](https://github.com/ycewe) - Setup base build for Github Repo.~~
-> 6. [Jean](https://github.com/JeanKoh) [Sean](https://github.com/Sean-Tay) - Finish up React Part 2.
+> 6. [Jean](https://github.com/JeanKoh) ~~[Sean](https://github.com/Sean-Tay)~~ - Finish up React Part 2.
 > 7. [Adam](https://github.com/Muhammad-Adam) - Create Short-Term Milestones.
 > 8. Add Travis and Heroku integration to Repo.
 
