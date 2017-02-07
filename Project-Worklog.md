@@ -1,8 +1,16 @@
 ***
 
+# Mid Week Tuesday
+
+> 1. [Sean](https://github.com/Sean-Tay) - Convert given DB format into ER Diagram specified format.
+> 2. [Eric](https://github.com/ycewe) - Do up User Profile page.
+> 3. [Adam](https://github.com/Muhammad-Adam) - Do up Exhibition page.
+> 4. [Darryl](https://github.com/Vylantze) - Research PM Library.
+> 5. [Jean](https://github.com/JeanKoh) - Do Matching logic.
+
 # Mid Week 4 Thursday
 
-> 1. [Sean](https://github.com/Sean-Tay) - Digitize Architecture and put in Developer Guide.
+> 1. ~~[Sean](https://github.com/Sean-Tay) - Digitize Architecture and put in Developer Guide.~~
 > 2. ~~[Adam](https://github.com/Muhammad-Adam) - Review and Redefine User Stories and Issues if necessary.~~
 > 3. ~~[Darryl](https://github.com/Vylantze) - Clean up Github Issues.~~
 > 4. ~~[Jean](https://github.com/JeanKoh) - Add Matches, Tags, and Admin Views to mockup UI.~~
