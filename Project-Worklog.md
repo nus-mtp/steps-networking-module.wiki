@@ -1,6 +1,6 @@
 ***
 
-# Mid Week Tuesday
+# Mid Week 5 Tuesday
 
 > 1. [Sean](https://github.com/Sean-Tay) - Convert given DB format into ER Diagram specified format.
 > 2. [Eric](https://github.com/ycewe) - Do up User Profile page.
@@ -17,11 +17,11 @@
 > 5. ~~[Eric](https://github.com/ycewe) - Setup base build for Github Repo.~~
 > 6. [Jean](https://github.com/JeanKoh) ~~[Sean](https://github.com/Sean-Tay)~~ - Finish up React Part 2.
 > 7. [Adam](https://github.com/Muhammad-Adam) - Create Short-Term Milestones.
-> 8. Add Travis and Heroku integration to Repo.
+> 8. Add ~~Travis~~ and Heroku integration to Repo.
 
 # Mid Week 4 Tuesday
 
-> 1. Finalize UI Layout.
+> 1. ~~Finalize UI Layout.~~
 >   * ~~[Sean](https://github.com/Sean-Tay) - Event, Profile Page~~
 >   * ~~[Darryl](https://github.com/Vylantze) - Event Layout Page~~
 >   * ~~[Jean](https://github.com/JeanKoh) - Home Page~~
