@@ -1,18 +1,29 @@
-## Directory Map in development (after npm install)
+## Directory Map in development for written source code
 ```
 ├── app
-│   ├── index.html
-│   ├── app.js
 │   ├── components
-│   ├── dist
+│   │   ├── chat
+│   │   │   ├── chatView.js
+│   │   ├── event
+│   │   │   ├── eventView.js
+│   │   ├── exhibition
+│   │   │   ├── exhibitionView.js
+│   │   ├── home
+│   │   │   ├── homeView.js
+│   │   ├── profile
+│   │   │   ├── profileView.js
+│   │   ├── project
+│   │   │   ├── profileView.js
+│   │   ├── app.js
 │   ├── database
+│   ├── dist
 │   ├── resources
 │   │   ├── images
 │   │   ├── style
+│   ├── index.html
+│   ├── main.js
 ├── documentation
-├── node_modules
 ├── server.js
-├── README.md
 ```
 
 ### app
@@ -26,6 +37,3 @@ Production folder. This is where gulp builds, and production files (bundled and 
 
 ### documentation
 Folder for diagrams and important user/developer documents.
-
-### node_modules
-Running `npm install` with create this folder with all the necessary dependencies in it.
