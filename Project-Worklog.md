@@ -1,12 +1,19 @@
 ***
 
+# Mid Week 6 Tuesday
+
+> 1. Accounts (Login / Logout)
+> 2. Event Read.
+> 3. User Read.
+> 4. Exhibition Read.
+
 # Mid Week 5 Tuesday
 
 > 1. [Sean](https://github.com/Sean-Tay) - Convert given DB format into ER Diagram specified format.
 > 2. [Eric](https://github.com/ycewe) - Do up User Profile page.
 > 3. [Adam](https://github.com/Muhammad-Adam) - Do up Exhibition page.
 > 4. [Darryl](https://github.com/Vylantze) - Research PM Library.
-> 5. [Jean](https://github.com/JeanKoh) - Do Matching logic.
+> 5. ~~[Jean](https://github.com/JeanKoh) - Do Matching logic.~~
 
 # Mid Week 4 Thursday
 
