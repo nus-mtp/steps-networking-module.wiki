@@ -2,7 +2,7 @@
 
 # Mid Week 6 Tuesday
 
-> 1. ~~Accounts (Login / Logout)~~
+> 1. ~~[Eric](https://github.com/ycewe) Accounts (Login / Logout)~~
 > 2. Event Read.
 > 3. User Read.
 > 4. Exhibition Read.
