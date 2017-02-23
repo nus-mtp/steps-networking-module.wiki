@@ -1,4 +1,11 @@
 ***
+# Mid Week 7 Tuesday
+
+> 1. ~~[Eric](https://github.com/ycewe) - Merge authentication files with Sean's~~
+> 2. [Sean] Setup database.
+> 3. [Darryl] Setup Chat Page.
+> 4. [Jean] Create object classes to call database.
+> 5. [Adam] Create event page layout and make navbar responsive.
 
 # Mid Week 6 Tuesday
 
