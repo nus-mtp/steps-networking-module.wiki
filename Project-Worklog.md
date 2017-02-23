@@ -1,5 +1,5 @@
 ***
-# Mid Week 7 Tuesday
+# Recess Week Tuesday
 
 > 1. ~~[Eric](https://github.com/ycewe) - Merge authentication files with Sean's~~
 > 2. [Sean] Setup database.
