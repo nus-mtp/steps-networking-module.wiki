@@ -11,7 +11,7 @@
 
 > 1. [Sean](https://github.com/Sean-Tay) - Convert given DB format into ER Diagram specified format.
 > 2. ~~[Eric](https://github.com/ycewe) - Do up User Profile page.~~
-> 3. [Adam](https://github.com/Muhammad-Adam) - Do up Exhibition page.
+> 3. ~~[Adam](https://github.com/Muhammad-Adam) - Do up Exhibition page.~~
 > 4. [Darryl](https://github.com/Vylantze) - Research PM Library.
 > 5. ~~[Jean](https://github.com/JeanKoh) - Do Matching logic.~~
 
@@ -22,9 +22,9 @@
 > 3. ~~[Darryl](https://github.com/Vylantze) - Clean up Github Issues.~~
 > 4. ~~[Jean](https://github.com/JeanKoh) - Add Matches, Tags, and Admin Views to mockup UI.~~
 > 5. ~~[Eric](https://github.com/ycewe) - Setup base build for Github Repo.~~
-> 6. [Jean](https://github.com/JeanKoh) ~~[Sean](https://github.com/Sean-Tay)~~ - Finish up React Part 2.
-> 7. [Adam](https://github.com/Muhammad-Adam) - Create Short-Term Milestones.
-> 8. Add ~~Travis~~ and Heroku integration to Repo.
+> 6. ~~[Jean](https://github.com/JeanKoh) ~~[Sean](https://github.com/Sean-Tay)~~ - Finish up React Part 2.~~ (KIV)
+> 7. ~~[Adam](https://github.com/Muhammad-Adam) - Create Short-Term Milestones.~~ (KIV)
+> 8. ~~Add Travis and Heroku integration to Repo.~~
 
 # Mid Week 4 Tuesday
 
