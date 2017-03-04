@@ -1,4 +1,12 @@
 ***
+# Mid Week 7 Thursday
+
+> 1. ~~[Eric](https://github.com/ycewe) - Fix event page responsiveness & restyle navbar ~~
+> 2. [Sean]
+> 3. [Darryl]
+> 4. [Jean]
+> 5. [Adam]
+
 # Recess Week Tuesday
 
 > 1. ~~[Eric](https://github.com/ycewe) - Merge authentication files with Sean's~~
