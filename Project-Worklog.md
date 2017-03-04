@@ -1,7 +1,7 @@
 ***
 # Mid Week 7 Thursday
 
-> 1. ~~[Eric](https://github.com/ycewe) - Fix event page responsiveness & restyle navbar ~~
+> 1. ~~[Eric](https://github.com/ycewe) - Fix event page responsiveness & restyle navbar~~
 > 2. [Sean]
 > 3. [Darryl]
 > 4. [Jean]
