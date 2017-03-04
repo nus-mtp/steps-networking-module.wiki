@@ -2,7 +2,7 @@
 # Mid Week 7 Thursday
 
 > 1. ~~[Eric](https://github.com/ycewe) - Fix event page responsiveness & restyle navbar~~
-> 2. [Sean]
+> 2. [Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB. Base Users done.
 > 3. [Darryl]
 > 4. [Jean]
 > 5. [Adam]
@@ -10,7 +10,7 @@
 # Recess Week Tuesday
 
 > 1. ~~[Eric](https://github.com/ycewe) - Merge authentication files with Sean's~~
-> 2. [Sean] Setup database.
+> 2. ~~[Sean](https://github.com/Sean-Tay) Setup our database.~~ (Most Schemas done)
 > 3. [Darryl] Setup Chat Page.
 > 4. [Jean] Create object classes to call database.
 > 5. [Adam] Create event page layout and make navbar responsive.
@@ -24,10 +24,10 @@
 
 # Mid Week 5 Tuesday
 
-> 1. [Sean](https://github.com/Sean-Tay) - Convert given DB format into ER Diagram specified format.
+> 1. ~~[Sean](https://github.com/Sean-Tay) - Convert given DB format into ER Diagram specified format.~~ (Delayed to after Setup DB)
 > 2. ~~[Eric](https://github.com/ycewe) - Do up User Profile page.~~
 > 3. ~~[Adam](https://github.com/Muhammad-Adam) - Do up Exhibition page.~~
-> 4. [Darryl](https://github.com/Vylantze) - Research PM Library.
+> 4. ~~[Darryl](https://github.com/Vylantze) - Research PM Library.~~ (Not using any)
 > 5. ~~[Jean](https://github.com/JeanKoh) - Do Matching logic.~~
 
 # Mid Week 4 Thursday
