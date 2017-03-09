@@ -5,7 +5,7 @@
 > 2. [Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB. Base Users done.
 > 3. [Darryl](https://github.com/Vylantze)
 > 4. [Jean] (https://github.com/JeanKoh) - Create object classes to call database. / Making Unit test for Object classes
-> 5. [Adam]
+> 5. [Adam](https://github.com/Muhammad-Adam)
 
 # Recess Week Tuesday
 
@@ -13,7 +13,7 @@
 > 2. ~~[Sean](https://github.com/Sean-Tay) Setup our database.~~ (Most Schemas done)
 > 3. ~~[Darryl](https://github.com/Vylantze) Setup Chat Page.~~
 > 4. ~~[Jean](https://github.com/JeanKoh) - Create object classes to call database.~~
-> 5. [Adam] Create event page layout and make navbar responsive.
+> 5. [Adam](https://github.com/Muhammad-Adam) Create event page layout and make navbar responsive.
 
 # Mid Week 6 Tuesday
 
