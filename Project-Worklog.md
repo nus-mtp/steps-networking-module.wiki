@@ -11,7 +11,7 @@
 
 > 1. ~~[Eric](https://github.com/ycewe) - Merge authentication files with Sean's~~
 > 2. ~~[Sean](https://github.com/Sean-Tay) Setup our database.~~ (Most Schemas done)
-> 3. [Darryl] Setup Chat Page.
+> 3. ~~[Darryl] Setup Chat Page.~~
 > 4. ~~[Jean](https://github.com/JeanKoh) - Create object classes to call database.~~
 > 5. [Adam] Create event page layout and make navbar responsive.
 
