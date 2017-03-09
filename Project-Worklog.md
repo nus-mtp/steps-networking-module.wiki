@@ -3,7 +3,7 @@
 
 > 1. ~~[Eric](https://github.com/ycewe) - Fix event page responsiveness & restyle navbar~~
 > 2. [Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB. Base Users done.
-> 3. [Darryl]
+> 3. [Darryl](https://github.com/Vylantze)
 > 4. [Jean] (https://github.com/JeanKoh) - Create object classes to call database. / Making Unit test for Object classes
 > 5. [Adam]
 
@@ -11,7 +11,7 @@
 
 > 1. ~~[Eric](https://github.com/ycewe) - Merge authentication files with Sean's~~
 > 2. ~~[Sean](https://github.com/Sean-Tay) Setup our database.~~ (Most Schemas done)
-> 3. ~~[Darryl] Setup Chat Page.~~
+> 3. ~~[Darryl](https://github.com/Vylantze) Setup Chat Page.~~
 > 4. ~~[Jean](https://github.com/JeanKoh) - Create object classes to call database.~~
 > 5. [Adam] Create event page layout and make navbar responsive.
 
