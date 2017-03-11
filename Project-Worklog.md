@@ -1,8 +1,15 @@
-***
+# Week 8 Sunday
+
+> 1. [Eric](https://github.com/ycewe)
+> 2. ~~[Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB done.~~
+> 3. [Darryl](https://github.com/Vylantze)
+> 4. [Jean] (https://github.com/JeanKoh)
+> 5. [Adam](https://github.com/Muhammad-Adam)
+
 # Mid Week 7 Thursday
 
 > 1. ~~[Eric](https://github.com/ycewe) - Fix event page responsiveness & restyle navbar~~
-> 2. [Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB. Base Users done.
+> 2. ~~[Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB. Base Users done.~~
 > 3. [Darryl](https://github.com/Vylantze)
 > 4. [Jean] (https://github.com/JeanKoh) - Create object classes to call database. / Making Unit test for Object classes
 > 5. [Adam](https://github.com/Muhammad-Adam)
