@@ -1,3 +1,11 @@
+# Week 9 Tuesday / Thursday
+
+> 1. [Eric](https://github.com/ycewe) - 
+> 2. [Sean](https://github.com/Sean-Tay) - Help setup the Routes for accessing DB information.
+> 3. [Darryl](https://github.com/Vylantze) -
+> 4. [Jean] (https://github.com/JeanKoh) - 
+> 5. [Adam](https://github.com/Muhammad-Adam)-
+
 # Week 8 Sunday
 
 > 1. ~~[Eric](https://github.com/ycewe) - Enable event attendance/reasons indication with toggle and create match page with swiping/toggling~~
