@@ -3,7 +3,7 @@
 > 1. [Eric](https://github.com/ycewe) - 
 > 2. [Sean](https://github.com/Sean-Tay) - Help setup the Routes for accessing DB information.
 > 3. [Darryl](https://github.com/Vylantze) -
-> 4. [Jean] (https://github.com/JeanKoh) - 
+> 4. [Jean](https://github.com/JeanKoh) - Help setup the Routes for accessing DB information.
 > 5. [Adam](https://github.com/Muhammad-Adam)-
 
 # Week 8 Sunday
@@ -11,7 +11,7 @@
 > 1. ~~[Eric](https://github.com/ycewe) - Enable event attendance/reasons indication with toggle and create match page with swiping/toggling~~
 > 2. ~~[Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB done.~~
 > 3. [Darryl](https://github.com/Vylantze)
-> 4. [Jean] (https://github.com/JeanKoh)
+> 4. [Jean](https://github.com/JeanKoh)
 > 5. [Adam](https://github.com/Muhammad-Adam)
 
 # Mid Week 7 Thursday
