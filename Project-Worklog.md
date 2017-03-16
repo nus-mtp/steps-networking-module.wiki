@@ -18,9 +18,9 @@
 
 > 1. ~~[Eric](https://github.com/ycewe) - Fix event page responsiveness & restyle navbar~~
 > 2. ~~[Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB. Base Users done.~~
-> 3. [Darryl](https://github.com/Vylantze)
-> 4. [Jean] (https://github.com/JeanKoh) - Create object classes to call database. / Making Unit test for Object classes
-> 5. [Adam](https://github.com/Muhammad-Adam)
+> 3. [Darryl](https://github.com/Vylantze) - 
+> 4. ~~[Jean](https://github.com/JeanKoh) - Create object classes to call database. / Making Unit test for Object classes.~~
+> 5. [Adam](https://github.com/Muhammad-Adam) - 
 
 # Recess Week Tuesday
 
