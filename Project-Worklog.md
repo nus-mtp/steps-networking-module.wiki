@@ -1,6 +1,6 @@
 # Week 9 Tuesday / Thursday
 
-> 1. [Eric](https://github.com/ycewe) - 
+> 1. [Eric](https://github.com/ycewe) - Address Linting Issues for Front End.
 > 2. [Sean](https://github.com/Sean-Tay) - Help setup the Routes for accessing DB information.
 > 3. [Darryl](https://github.com/Vylantze) -
 > 4. [Jean](https://github.com/JeanKoh) - Help setup the Routes for accessing DB information.
