@@ -2,7 +2,7 @@
 
 > 1. [Eric](https://github.com/ycewe) - Address Linting Issues for Front End.
 > 2. [Sean](https://github.com/Sean-Tay) - Help setup the Routes for accessing DB information.
-> 3. [Darryl](https://github.com/Vylantze) -
+> 3. [Darryl](https://github.com/Vylantze) - Setup Map page.
 > 4. [Jean](https://github.com/JeanKoh) - Help setup the Routes for accessing DB information.
 > 5. [Adam](https://github.com/Muhammad-Adam)-
 
