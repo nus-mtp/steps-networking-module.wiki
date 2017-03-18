@@ -1,6 +1,6 @@
 # Week 9 Tuesday / Thursday
 
-> 1. ~~[Eric](https://github.com/ycewe) - Address Linting Issues for Front End, enable read all events from database to homepage, enable commenting and adding of tags, enable preview of profile when matching and improve responsiveness of preview.~~
+> 1. ~~[Eric](https://github.com/ycewe) - Address some linting Issues for Front End, enable read all events from database to homepage, enable commenting and adding of tags, enable preview of profile when matching and improve responsiveness of preview.~~
 > 2. [Sean](https://github.com/Sean-Tay) - Help setup the Routes for accessing DB information.
 > 3. [Darryl](https://github.com/Vylantze) - Setup Map page.
 > 4. [Jean](https://github.com/JeanKoh) - Help setup the Routes for accessing DB information.
