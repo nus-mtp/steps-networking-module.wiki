@@ -33,15 +33,16 @@
 # Mid Week 6 Tuesday
 
 > 1. ~~[Eric](https://github.com/ycewe) - Accounts (Login / Logout)~~
-> 2. ~~Event Read.~~
-> 3. ~~User Read.~~
-> 4. Exhibition Read.
+> 2. ~~[Adam](https://github.com/Muhammad-Adam) - Enhanced the layout of the Project page (was called Exhibition page previously). Issue [#81](https://github.com/nus-mtp/steps-networking-module/issues/81).~~ Commit [`78a5f7d`](https://github.com/nus-mtp/steps-networking-module/commit/78a5f7dfda70cf0273bdda9bb4d600013ce4f3cb), [`8089523`](https://github.com/nus-mtp/steps-networking-module/commit/8089523c297b5df57747d4ddac4ee44c9510f1f9), [`4c98712`](https://github.com/nus-mtp/steps-networking-module/commit/4c98712076934cdfbf0b8c099e29153c25ffd95a), [`240629e`](https://github.com/nus-mtp/steps-networking-module/commit/240629e8aa81a5ce157af0d9ecd764a566676c70)
+> 3. ~~Event Read.~~
+> 4. ~~User Read.~~
+> 5. Exhibition Read.
 
 # Mid Week 5 Tuesday
 
 > 1. ~~[Sean](https://github.com/Sean-Tay) - Convert given DB format into ER Diagram specified format.~~ (Delayed to after Setup DB)
 > 2. ~~[Eric](https://github.com/ycewe) - Create a mockup template for User Profile page.~~
-> 3. ~~[Adam](https://github.com/Muhammad-Adam) - Create a mockup template for Exhibition page.~~
+> 3. ~~[Adam](https://github.com/Muhammad-Adam) - Create a mockup template for Exhibition page. Issue [#81](https://github.com/nus-mtp/steps-networking-module/issues/81).~~ Commit [`7816070`](https://github.com/nus-mtp/steps-networking-module/commit/7816070e68760568d92379375f6409609446ce89)
 > 4. ~~[Darryl](https://github.com/Vylantze) - Research PM Library.~~ (Not using any)
 > 5. ~~[Jean](https://github.com/JeanKoh) - Do Matching logic.~~
 
