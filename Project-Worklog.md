@@ -4,7 +4,7 @@
 > 2. ~~[Sean](https://github.com/Sean-Tay) - Linted and fixed objectClasses, help setup the Routes for accessing DB information.~~ [Pull Request #197](https://github.com/nus-mtp/steps-networking-module/pull/197). 
 > - User [`ab96818`](https://github.com/nus-mtp/steps-networking-module/pull/197/commits/ab9681822ff1ed3fed8bf3f64133f575dac1d301)
 > - Exhibition [`ca90ae8`](https://github.com/nus-mtp/steps-networking-module/pull/197/commits/ca90ae8ed3a43da5742108d38c1a3510974b2503)
-> 3. [Darryl](https://github.com/Vylantze) - Setup Map page.
+> 3. ~~[Darryl](https://github.com/Vylantze) - Setup Map page.]~~ [Pull Request #200](https://github.com/nus-mtp/steps-networking-module/pull/200)
 > 4. ~~[Jean](https://github.com/JeanKoh) - Help setup the Routes for accessing DB information for Messages, Comments and Events.~~
 [Pull Request #197](https://github.com/nus-mtp/steps-networking-module/pull/197) [`9a6912c`](https://github.com/nus-mtp/steps-networking-module/commit/9a6912c83fbfc59d8b4ac1d63b43eba6abea220b), [`7c93625`](https://github.com/nus-mtp/steps-networking-module/commit/7c936259510e1810fb74990eadb85015573be43a)
 > - ~~Updated objectClasses and tests with exhibition references~~ [Pull Request #203](https://github.com/nus-mtp/steps-networking-module/pull/203)[`4b90cfc`](https://github.com/nus-mtp/steps-networking-module/commit/4b90cfca18ca78e34ecfcdbd1743de08b370c53e)
@@ -21,7 +21,7 @@
 > 1. ~~Finalized on the main theme of our project~~
 > 2. ~~[Eric](https://github.com/ycewe) - Enable event attendance/reasons indication with toggle and create match page with swiping/toggling.~~
 > 3. ~~[Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB done. Issue [#127](https://github.com/nus-mtp/steps-networking-module/issues/127)~~
-> 4. [Darryl](https://github.com/Vylantze) - 
+> 4. ~~[Darryl](https://github.com/Vylantze) - Create tabs for chat page ['cf22f29'](https://github.com/nus-mtp/steps-networking-module/commit/cf22f29727de39e841612bbc1d6e6372e08d1e09)~~
 > 5. [Jean](https://github.com/JeanKoh) 
 > - ~~updating Object classes for message/comments and their Test case.~~ [Pull Request #184](https://github.com/nus-mtp/steps-networking-module/pull/184/)
 > - ~~Updated objectClasses and reformatted test cases~~ [`dc6f718`](https://github.com/nus-mtp/steps-networking-module/commit/dc6f718f492c64fdef483767b7da4dcd575b24b6) [`167f612`](https://github.com/nus-mtp/steps-networking-module/commit/167f612887f876ba6fceb999649c6ac394fe388e) [`4762c2a`](https://github.com/nus-mtp/steps-networking-module/commit/4762c2a4eb3a8146538d84ae211a0d5247e68f39)
@@ -33,7 +33,7 @@
 
 > 1. ~~[Eric](https://github.com/ycewe) - Fix event page responsiveness & restyle navbar~~
 > 2. ~~[Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB. Base Users done. Issue [#127](https://github.com/nus-mtp/steps-networking-module/issues/127)~~
-> 3. [Darryl](https://github.com/Vylantze) - 
+> 3. ~~[Darryl](https://github.com/Vylantze) Setup Chat Page.~~
 > 4. ~~[Jean](https://github.com/JeanKoh) - Create object classes to wrap around mongoose model. / Making Unit test for Object classes.~~ [`9dfcbe2`](https://github.com/nus-mtp/steps-networking-module/commit/9dfcbe27dd397d52c0d695b820f9db240a9a0a8f)[`4902685`](https://github.com/nus-mtp/steps-networking-module/commit/49026853757ae2079f3e7ddf5bbe184bc597e734)  [`92b1820`](https://github.com/nus-mtp/steps-networking-module/commit/92b1820967464978932d96ee6436b65adb73635b)
 > 5. ~~[Adam](https://github.com/Muhammad-Adam) - Adding more functionalities to the Homeview page.~~ Commit [`0d1f3fb`](https://github.com/nus-mtp/steps-networking-module/commit/0d1f3fb0c5c46e2b8bc62aa98a7ff20885e13dc9), [`851d739`](https://github.com/nus-mtp/steps-networking-module/commit/851d739c42966e4771ed6f2ce93733c2301d55a4), [`c5843e8`](https://github.com/nus-mtp/steps-networking-module/commit/c5843e8e25cd50a477228b94b228754237dc60fe)
 
