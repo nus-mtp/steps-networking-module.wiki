@@ -1,11 +1,11 @@
 # Week 9
 
 > 1. ~~[Eric](https://github.com/ycewe) - Address some linting Issues for Front End, enable read all events from database to homepage, enable commenting and adding of tags, enable preview of profile when matching and improve responsiveness of preview.~~
-> 2. [Sean](https://github.com/Sean-Tay) - Linted and fixed objectClasses, help setup the Routes for accessing DB information [Pull Request #197](https://github.com/nus-mtp/steps-networking-module/pull/197). 
+> 2. ~~[Sean](https://github.com/Sean-Tay) - Linted and fixed objectClasses, help setup the Routes for accessing DB information.~~ [Pull Request #197](https://github.com/nus-mtp/steps-networking-module/pull/197). 
 > - User [`ab96818`](https://github.com/nus-mtp/steps-networking-module/pull/197/commits/ab9681822ff1ed3fed8bf3f64133f575dac1d301)
 > - Exhibition [`ca90ae8`](https://github.com/nus-mtp/steps-networking-module/pull/197/commits/ca90ae8ed3a43da5742108d38c1a3510974b2503)
 > 3. [Darryl](https://github.com/Vylantze) - Setup Map page.
-> 4. [Jean](https://github.com/JeanKoh) - ~~Help setup the Routes for accessing DB information for Messages, Comments and Events.~~
+> 4. ~~[Jean](https://github.com/JeanKoh) - Help setup the Routes for accessing DB information for Messages, Comments and Events.~~
 [Pull Request #197](https://github.com/nus-mtp/steps-networking-module/pull/197) [`9a6912c`](https://github.com/nus-mtp/steps-networking-module/commit/9a6912c83fbfc59d8b4ac1d63b43eba6abea220b), [`7c93625`](https://github.com/nus-mtp/steps-networking-module/commit/7c936259510e1810fb74990eadb85015573be43a)
 > - ~~Updated objectClasses and tests with exhibition references~~ [Pull Request #203](https://github.com/nus-mtp/steps-networking-module/pull/203)[`4b90cfc`](https://github.com/nus-mtp/steps-networking-module/commit/4b90cfca18ca78e34ecfcdbd1743de08b370c53e)
 [`04a0ed0`](https://github.com/nus-mtp/steps-networking-module/commit/04a0ed01dfcacfee4a2923f17ff0ba7632688ecf)
