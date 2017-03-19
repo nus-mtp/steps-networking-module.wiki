@@ -4,6 +4,7 @@
 > 2. [Sean](https://github.com/Sean-Tay) - Help setup the Routes for accessing DB information.
 > 3. [Darryl](https://github.com/Vylantze) - Setup Map page.
 > 4. [Jean](https://github.com/JeanKoh) - Help setup the Routes for accessing DB information.
+9a6912c83fbfc59d8b4ac1d63b43eba6abea220b
 > 5. [Adam](https://github.com/Muhammad-Adam)-
 
 # Week 8 Sunday
