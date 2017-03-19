@@ -40,8 +40,8 @@
 # Mid Week 5 Tuesday
 
 > 1. ~~[Sean](https://github.com/Sean-Tay) - Convert given DB format into ER Diagram specified format.~~ (Delayed to after Setup DB)
-> 2. ~~[Eric](https://github.com/ycewe) - Do up User Profile page.~~
-> 3. ~~[Adam](https://github.com/Muhammad-Adam) - Do up Exhibition page.~~
+> 2. ~~[Eric](https://github.com/ycewe) - Create a mockup template for User Profile page.~~
+> 3. ~~[Adam](https://github.com/Muhammad-Adam) - Create a mockup template for Exhibition page.~~
 > 4. ~~[Darryl](https://github.com/Vylantze) - Research PM Library.~~ (Not using any)
 > 5. ~~[Jean](https://github.com/JeanKoh) - Do Matching logic.~~
 
@@ -52,8 +52,8 @@
 > 3. ~~[Darryl](https://github.com/Vylantze) - Clean up Github Issues.~~
 > 4. ~~[Jean](https://github.com/JeanKoh) - Add Matches, Tags, and Admin Views to mockup UI.~~
 > 5. ~~[Eric](https://github.com/ycewe) - Setup base build for Github Repo.~~
-> 6. ~~[Jean](https://github.com/JeanKoh) ~~[Sean](https://github.com/Sean-Tay)~~ - Finish up React Part 2.~~ (KIV)
-> 7. ~~[Adam](https://github.com/Muhammad-Adam) - Create Short-Term Milestones.~~ (KIV)
+> 6. ~~[Jean](https://github.com/JeanKoh) ~~[Sean](https://github.com/Sean-Tay)~~ - Finish up React Part 2.~~
+> 7. ~~[Adam](https://github.com/Muhammad-Adam) - Create Short-Term Milestones.~~
 > 8. ~~Add Travis and Heroku integration to Repo.~~
 
 # Mid Week 4 Tuesday
@@ -63,6 +63,7 @@
 >   * ~~[Darryl](https://github.com/Vylantze) - Event Layout Page~~
 >   * ~~[Jean](https://github.com/JeanKoh) - Home Page~~
 >   * ~~[Eric](https://github.com/ycewe) - Profile, PM, and Password Page~~
+>   * ~~[Adam](https://github.com/Muhammad-Adam) - Home Page and Profile~~
 > 2. ~~Decide on High Level Software Architecture of Project.~~
 > 3. ~~[Adam](https://github.com/Muhammad-Adam) - Fully import all User Stories into the Software Requirements.~~
 
@@ -75,11 +76,11 @@
 # Mid Week 3 Wednesday
 
 > 1. ~~Come up with new User Stories based on specification with Dr. Anand.~~
-> 2. ~~Draft User Survey based on new User Stories.~~ (KIV)
+> 2. ~~Draft User Survey based on new User Stories.~~
 > 3. ~~ER Diagram to draft Data Relationships.~~
 
 # End of Week 2 Friday
 
 > 1. ~~Refine User Stories.~~
-> 2. ~~Draft User Survey.~~ (KIV)
-> 3. ~~Learn Javascript and React JS from Codeacademy.~~
+> 2. ~~Draft User Survey.~~
+> 3. ~~Learn Javascript and React JS Part 1 and 2 from Codeacademy.~~
