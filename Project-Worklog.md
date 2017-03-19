@@ -8,11 +8,12 @@
 
 # Week 8 Sunday
 
-> 1. ~~[Eric](https://github.com/ycewe) - Enable event attendance/reasons indication with toggle and create match page with swiping/toggling.~~
-> 2. ~~[Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB done.~~
-> 3. [Darryl](https://github.com/Vylantze) - 
-> 4. ~~[Jean](https://github.com/JeanKoh) - updating Object classes for message/comments. Test case.~~
-> 5. [Adam](https://github.com/Muhammad-Adam) - 
+> 1. ~~Finalized on the main theme of our project~~
+> 2. ~~[Eric](https://github.com/ycewe) - Enable event attendance/reasons indication with toggle and create match page with swiping/toggling.~~
+> 3. ~~[Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB done.~~
+> 4. [Darryl](https://github.com/Vylantze) - 
+> 5. ~~[Jean](https://github.com/JeanKoh) - updating Object classes for message/comments. Test case.~~
+> 6. [Adam](https://github.com/Muhammad-Adam) - 
 
 # Mid Week 7 Thursday
 
@@ -20,15 +21,15 @@
 > 2. ~~[Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB. Base Users done.~~
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. ~~[Jean](https://github.com/JeanKoh) - Create object classes to call database. / Making Unit test for Object classes.~~
-> 5. [Adam](https://github.com/Muhammad-Adam) - 
+> 5. ~~[Adam](https://github.com/Muhammad-Adam) - Adding more functionalities to the Homeview page.~~ Commit [`0d1f3fb`](https://github.com/nus-mtp/steps-networking-module/commit/0d1f3fb0c5c46e2b8bc62aa98a7ff20885e13dc9), [`851d739`](https://github.com/nus-mtp/steps-networking-module/commit/851d739c42966e4771ed6f2ce93733c2301d55a4), [`c5843e8`](https://github.com/nus-mtp/steps-networking-module/commit/c5843e8e25cd50a477228b94b228754237dc60fe)
 
 # Recess Week Tuesday
 
-> 1. ~~[Eric](https://github.com/ycewe) - Merge authentication files with Sean's~~
+> 1. ~~[Eric](https://github.com/ycewe) - Merge authentication files with [Sean](https://github.com/Sean-Tay)'s~~
 > 2. ~~[Sean](https://github.com/Sean-Tay) Setup our database.~~ (Most Schemas done)
 > 3. ~~[Darryl](https://github.com/Vylantze) Setup Chat Page.~~
 > 4. ~~[Jean](https://github.com/JeanKoh) - Create object classes to call database.~~
-> 5. ~~[Adam](https://github.com/Muhammad-Adam) Create event page layout and make navbar responsive.~~
+> 5. ~~[Adam](https://github.com/Muhammad-Adam) Create a mockup template for Homeview page. Issue [#86](https://github.com/nus-mtp/steps-networking-module/issues/86).~~ Commit [`2fbc45e`](https://github.com/nus-mtp/steps-networking-module/commit/2fbc45ef4853bccde786b3adfedbe51b48edb8f8)
 
 # Mid Week 6 Tuesday
 
