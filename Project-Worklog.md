@@ -57,7 +57,7 @@
 # Week 5
 
 > 1. ~~[Sean](https://github.com/Sean-Tay) - Convert given DB format into ER Diagram specified format.~~ (Delayed to after Setup DB)
-> 2. ~~[Eric](https://github.com/ycewe) - Create a mockup template for User Profile page.~~
+> 2. ~~[Eric](https://github.com/ycewe) - Create a mockup template for User Profile page.~~ [Pull Request #90](https://github.com/nus-mtp/steps-networking-module/pull/90) [Pull Request #88](https://github.com/nus-mtp/steps-networking-module/pull/88) [Pull Request #78](https://github.com/nus-mtp/steps-networking-module/pull/78)
 > 3. ~~[Adam](https://github.com/Muhammad-Adam) - Create a mockup template for Exhibition page. Issue [#81](https://github.com/nus-mtp/steps-networking-module/issues/81).~~ Commit [`7816070`](https://github.com/nus-mtp/steps-networking-module/commit/7816070e68760568d92379375f6409609446ce89)
 > 4. ~~[Darryl](https://github.com/Vylantze) - Research PM Library.~~ (Not using any)
 > 5. ~~[Jean](https://github.com/JeanKoh) - Do Matching logic. Update: Not relevant at this time~~
@@ -68,7 +68,7 @@
 > 2. ~~[Adam](https://github.com/Muhammad-Adam) - Review and Redefine User Stories and Issues if necessary.~~
 > 3. ~~[Darryl](https://github.com/Vylantze) - Clean up Github Issues.~~
 > 4. ~~[Jean](https://github.com/JeanKoh) - Add Matches, Tags, and Admin Views to mockup UI.~~
-> 5. ~~[Eric](https://github.com/ycewe) - Setup base build for Github Repo.~~
+> 5. ~~[Eric](https://github.com/ycewe) - Setup base build for Github Repo.~~ [Pull Request #31](https://github.com/nus-mtp/steps-networking-module/pull/31)
 > 6. ~~[Jean](https://github.com/JeanKoh) ~~[Sean](https://github.com/Sean-Tay)~~ - Finish up React Part 2.~~
 > 7. ~~[Adam](https://github.com/Muhammad-Adam) - Create Short-Term Milestones.~~
 > 8. ~~Add Travis and Heroku integration to Repo.~~
