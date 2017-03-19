@@ -30,7 +30,8 @@ A functional requirement describes what a software system should do.
 11. As a user, I want to be notified when other users are PMing me so that I am not required to check my inbox frequently.  
 12. As a user, I want to be able to see ONLY those exhibitions I may have interest in.  
 13. As a user, I want to be able to edit my preference so that in case I have other reasons to attend.  
-14. As a user, I want to link my external projects/portfolios so other users can view them.  
+14. As a user, I want to link my external projects/portfolios so other users can view them.
+15. As a user, I want to be able to edit my profile such as descriptions so that information can be updated and relevant.
 
 **Exhibitors***  
 
