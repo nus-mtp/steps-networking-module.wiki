@@ -1,3 +1,11 @@
+# Week 10
+
+> 1. [Eric](https://github.com/ycewe) - 
+> 2. [Sean](https://github.com/Sean-Tay) - 
+> 3. [Darryl](https://github.com/Vylantze) - 
+> 4. [Jean](https://github.com/JeanKoh) -
+> 5. [Adam](https://github.com/Muhammad-Adam) -
+
 # Week 9
 
 > 1. ~~[Eric](https://github.com/ycewe) - Address some linting Issues for Front End, enable read all events from database to homepage, enable commenting and adding of tags, enable preview of profile when matching and improve responsiveness of preview.~~ [Pull Request #188](https://github.com/nus-mtp/steps-networking-module/pull/188) [Pull Request #181](https://github.com/nus-mtp/steps-networking-module/pull/181 ) [Pull Request #192](https://github.com/nus-mtp/steps-networking-module/pull/192) [Pull Request #194](https://github.com/nus-mtp/steps-networking-module/pull/194) [Pull Request #178](https://github.com/nus-mtp/steps-networking-module/pull/178)
