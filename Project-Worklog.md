@@ -1,7 +1,8 @@
 # Week 10
 
 > 1. [Eric](https://github.com/ycewe) - 
-> 2. [Sean](https://github.com/Sean-Tay) - 
+> 2. [Sean](https://github.com/Sean-Tay) - Adding, updating, refining Routes and Object Classes for:
+> - User
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) -
 > 5. [Adam](https://github.com/Muhammad-Adam) -
