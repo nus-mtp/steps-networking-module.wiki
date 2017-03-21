@@ -4,7 +4,7 @@
 > 2. [Sean](https://github.com/Sean-Tay) - Adding, updating, refining Routes and Object Classes for:
 >   * User
 > 3. [Darryl](https://github.com/Vylantze) - 
-> 4. [Jean](https://github.com/JeanKoh) -
+> 4. [Jean](https://github.com/JeanKoh) - Update Event Object class and Event routes
 > 5. [Adam](https://github.com/Muhammad-Adam) -
 
 # Week 9
