@@ -1,8 +1,9 @@
 # Week 10
 
 > 1. [Eric](https://github.com/ycewe) - 
-> 2. [Sean](https://github.com/Sean-Tay) - Adding, updating, refining Routes and Object Classes for:
->   * User
+> 2. [Sean](https://github.com/Sean-Tay) - 
+>   * Adding, updating, refining User, Exhibition and Attendance Routes and Object Classes. [Pull Request #211](https://github.com/nus-mtp/steps-networking-module/pull/211)
+>   * Fixing bugs with fullStepsConverterScript.js. [Pull Request #211](https://github.com/nus-mtp/steps-networking-module/pull/211)
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) - Update Event Object class and Event routes
 > 5. [Adam](https://github.com/Muhammad-Adam) -
