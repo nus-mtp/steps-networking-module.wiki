@@ -12,7 +12,7 @@
 > 2. [Sean](https://github.com/Sean-Tay) - 
 >   * Adding, updating, refining User, Exhibition and Attendance Routes and Object Classes. [Pull Request #211](https://github.com/nus-mtp/steps-networking-module/pull/211), [Pull Request #219](https://github.com/nus-mtp/steps-networking-module/pull/219)
 >   * Fixing bugs with fullStepsConverterScript.js. [Pull Request #211](https://github.com/nus-mtp/steps-networking-module/pull/211)
->   * Optimizing Backend. Issue [#228](https://github.com/nus-mtp/steps-networking-module/issues/228)
+>   * Optimizing Backend. Issue [#228](https://github.com/nus-mtp/steps-networking-module/issues/228) [Pull Request #230](https://github.com/nus-mtp/steps-networking-module/pull/230)
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) - Update Event Object class and Event routes
 > 5. [Adam](https://github.com/Muhammad-Adam) -
