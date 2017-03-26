@@ -2,7 +2,7 @@
 
 > 1. [Eric](https://github.com/ycewe) - 
 > 2. [Sean](https://github.com/Sean-Tay) - 
->    * Add an activeStepsConverterScript - which only converts information from the currently active Event.
+>    * Add an activeStepsConverterScript - which only converts information from the currently active Event. Issue [#232](https://github.com/nus-mtp/steps-networking-module/issues/232)
 >    * Further optimizing Backend.
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) - socket.io server side for message
