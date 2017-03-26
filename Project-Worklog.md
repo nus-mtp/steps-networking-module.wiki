@@ -5,7 +5,7 @@
 >    * Add an activeStepsConverterScript - which only converts information from the currently active Event.
 >    * Further optimizing Backend.
 > 3. [Darryl](https://github.com/Vylantze) - 
-> 4. [Jean](https://github.com/JeanKoh) -
+> 4. [Jean](https://github.com/JeanKoh) - socket.io server side for message
 > 5. [Adam](https://github.com/Muhammad-Adam) -
 
 # Week 10
@@ -16,7 +16,9 @@
 >    * ~~Fixing bugs with fullStepsConverterScript.js.~~ [Pull Request #211](https://github.com/nus-mtp/steps-networking-module/pull/211)
 >    * ~~Optimizing Backend.~~ Issue [#228](https://github.com/nus-mtp/steps-networking-module/issues/228) [Pull Request #230](https://github.com/nus-mtp/steps-networking-module/pull/230)
 > 3. [Darryl](https://github.com/Vylantze) - 
-> 4. [Jean](https://github.com/JeanKoh) - Update Event Object class and Event routes
+> 4. [Jean](https://github.com/JeanKoh) - 
+>    * ~~Update Event Object class and Event routes~~
+>    * ~~Updated Message route to create when new object when calling update~~
 > 5. [Adam](https://github.com/Muhammad-Adam) -
 
 # Week 9
