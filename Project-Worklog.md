@@ -10,9 +10,9 @@
 
 > 1. ~~[Eric](https://github.com/ycewe) - Create specific client-side routes, display data from database~~ [Pull Request #227](https://github.com/nus-mtp/steps-networking-module/pull/227) [Pull Request #225](https://github.com/nus-mtp/steps-networking-module/pull/225) [Pull Request #224](https://github.com/nus-mtp/steps-networking-module/pull/224) [Pull Request #223](https://github.com/nus-mtp/steps-networking-module/pull/223) [Pull Request #218](https://github.com/nus-mtp/steps-networking-module/pull/218) [Pull Request #213](https://github.com/nus-mtp/steps-networking-module/pull/213) [Pull Request #210](https://github.com/nus-mtp/steps-networking-module/pull/210) [Pull Request #209](https://github.com/nus-mtp/steps-networking-module/pull/209) [Pull Request #206](https://github.com/nus-mtp/steps-networking-module/pull/206)
 > 2. [Sean](https://github.com/Sean-Tay) - 
->   * Adding, updating, refining User, Exhibition and Attendance Routes and Object Classes. [Pull Request #211](https://github.com/nus-mtp/steps-networking-module/pull/211), [Pull Request #219](https://github.com/nus-mtp/steps-networking-module/pull/219)
->   * Fixing bugs with fullStepsConverterScript.js. [Pull Request #211](https://github.com/nus-mtp/steps-networking-module/pull/211)
->   * Optimizing Backend. Issue [#228](https://github.com/nus-mtp/steps-networking-module/issues/228) [Pull Request #230](https://github.com/nus-mtp/steps-networking-module/pull/230)
+>   * ~~Adding, updating, refining User, Exhibition and Attendance Routes and Object Classes.~~ [Pull Request #211](https://github.com/nus-mtp/steps-networking-module/pull/211), [Pull Request #219](https://github.com/nus-mtp/steps-networking-module/pull/219)
+>   * ~~Fixing bugs with fullStepsConverterScript.js.~~ [Pull Request #211](https://github.com/nus-mtp/steps-networking-module/pull/211)
+>   * ~~Optimizing Backend.~~ Issue [#228](https://github.com/nus-mtp/steps-networking-module/issues/228) [Pull Request #230](https://github.com/nus-mtp/steps-networking-module/pull/230)
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) - Update Event Object class and Event routes
 > 5. [Adam](https://github.com/Muhammad-Adam) -
