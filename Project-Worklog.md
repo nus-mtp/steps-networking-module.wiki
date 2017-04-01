@@ -70,8 +70,9 @@
 >      * [Commit `04a0ed0`](https://github.com/nus-mtp/steps-networking-module/commit/04a0ed01dfcacfee4a2923f17ff0ba7632688ecf)
 >    * ~~Linted and fixed disconnection issue for tests~~ 
 >      * [Commit `635ad66`](https://github.com/nus-mtp/steps-networking-module/commit/635ad665ef4dfd7c9d64752b1b903b4ddd81e5f6)
-> 5. ~~[Adam](https://github.com/Muhammad-Adam) - 
->    * Implemented a filter interface where users can filter out projects based on the taggings. [Issue #143](https://github.com/nus-mtp/steps-networking-module/issues/143).~~ 
+> 5. [Adam](https://github.com/Muhammad-Adam) - 
+>    * ~~Implemented a filter interface where users can filter out projects based on the taggings.~~ 
+>      * [Issue #143](https://github.com/nus-mtp/steps-networking-module/issues/143).~~ 
 >      * [Commit `3b82ece`](https://github.com/nus-mtp/steps-networking-module/commit/3b82ece77c75144275ae912cd795d130e0ddf64e)
 >      * [Commit `8770406`](https://github.com/nus-mtp/steps-networking-module/commit/87704062811f2c3819efacceae8e73b1aa3f8d68)     
 >      * [Commit `9d894b9`](https://github.com/nus-mtp/steps-networking-module/commit/9d894b901d7388df7bc1a9424ac7abc2483c09c4)
