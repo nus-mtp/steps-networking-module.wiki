@@ -212,24 +212,6 @@
 
 # Week 4
 
-> 1. [Sean](https://github.com/Sean-Tay) - 
->    * Digitize Architecture and put in Developer Guide.
-> 2. [Adam](https://github.com/Muhammad-Adam) - 
->    * Review and Redefine User Stories and Issues if necessary.
-> 3. [Darryl](https://github.com/Vylantze) - 
->    * Clean up Github Issues.
-> 4. [Jean](https://github.com/JeanKoh) - 
->    * Add Matches, Tags, and Admin Views to mockup UI.
-> 5. [Eric](https://github.com/ycewe) - 
->    * Setup base build for Github Repo. 
->      * [Pull Request #31](https://github.com/nus-mtp/steps-networking-module/pull/31)
-> 6. [Jean](https://github.com/JeanKoh) [Sean](https://github.com/Sean-Tay) - 
->    * Finish up React Part 2.
-> 7. [Adam](https://github.com/Muhammad-Adam) - Create Short-Term Milestones.
-> 8. ~~Add Travis and Heroku integration to Repo.~~
-
-# Mid Week 4 Tuesday
-
 > 1. ~~Finalize UI Layout.~~
 >   * ~~[Sean](https://github.com/Sean-Tay) - Event, Profile Page~~
 >   * ~~[Darryl](https://github.com/Vylantze) - Event Layout Page~~
@@ -237,19 +219,32 @@
 >   * ~~[Eric](https://github.com/ycewe) - Profile, PM, and Password Page~~
 >   * ~~[Adam](https://github.com/Muhammad-Adam) - Home Page and Profile~~
 > 2. ~~Decide on High Level Software Architecture of Project.~~
-> 3. ~~[Adam](https://github.com/Muhammad-Adam) - Fully import all User Stories into the Software Requirements.~~
+> 3. [Adam](https://github.com/Muhammad-Adam) - 
+>    * ~~Fully import all User Stories into the Software Requirements.~~
+> 4. [Sean](https://github.com/Sean-Tay) - 
+>    * Digitize Architecture and put in Developer Guide.
+> 5. [Adam](https://github.com/Muhammad-Adam) - 
+>    * Review and Redefine User Stories and Issues if necessary.
+> 6. [Darryl](https://github.com/Vylantze) - 
+>    * Clean up Github Issues.
+> 7. [Jean](https://github.com/JeanKoh) - 
+>    * Add Matches, Tags, and Admin Views to mockup UI.
+> 8. [Eric](https://github.com/ycewe) - 
+>    * Setup base build for Github Repo. 
+>      * [Pull Request #31](https://github.com/nus-mtp/steps-networking-module/pull/31)
+> 9. [Jean](https://github.com/JeanKoh) [Sean](https://github.com/Sean-Tay) - 
+>    * Finish up React Part 2.
+> 10. [Adam](https://github.com/Muhammad-Adam) - Create Short-Term Milestones.
+> 11. ~~Add Travis and Heroku integration to Repo.~~
 
-# End of Week 3 Friday
-
-> 1. ~~Draft UI Layout.~~
-> 2. ~~Decide on High Level Software Architecture of Project.~~
-> 3. ~~Fully import all User Stories into the Issue Tracker (Admin-Related).~~
-
-# Mid Week 3 Wednesday
+# Week 3 
 
 > 1. ~~Come up with new User Stories based on specification with Dr. Anand.~~
 > 2. ~~Draft User Survey based on new User Stories.~~
 > 3. ~~ER Diagram to draft Data Relationships.~~
+> 4. ~~Draft UI Layout.~~
+> 5. ~~Decide on High Level Software Architecture of Project.~~
+> 6. ~~Fully import all User Stories into the Issue Tracker (Admin-Related).~~
 
 # Week 2
 
