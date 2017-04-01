@@ -2,7 +2,8 @@
 
 > 1. [Eric](https://github.com/ycewe) - 
 > 2. [Sean](https://github.com/Sean-Tay) - 
->    * Add an activeStepsConverterScript - which only converts information from the currently active Event. Issue [#232](https://github.com/nus-mtp/steps-networking-module/issues/232)
+>    * ~~Add an activeStepsConverterScript, which only converts information from the currently active Event.~~
+>      * [Issue #232](https://github.com/nus-mtp/steps-networking-module/issues/232)
 >    * Further refining routes. 
 >      * [Pull Request #234](https://github.com/nus-mtp/steps-networking-module/pull/234) 
 >      * [Pull Request #237](https://github.com/nus-mtp/steps-networking-module/pull/237) 
@@ -16,16 +17,17 @@
 
 # Week 10
 
-> 1. ~~[Eric](https://github.com/ycewe) - Create specific client-side routes, display data from database~~ 
->    * [Pull Request #227](https://github.com/nus-mtp/steps-networking-module/pull/227) 
->    * [Pull Request #225](https://github.com/nus-mtp/steps-networking-module/pull/225) 
->    * [Pull Request #224](https://github.com/nus-mtp/steps-networking-module/pull/224) 
->    * [Pull Request #223](https://github.com/nus-mtp/steps-networking-module/pull/223) 
->    * [Pull Request #218](https://github.com/nus-mtp/steps-networking-module/pull/218) 
->    * [Pull Request #213](https://github.com/nus-mtp/steps-networking-module/pull/213) 
->    * [Pull Request #210](https://github.com/nus-mtp/steps-networking-module/pull/210) 
->    * [Pull Request #209](https://github.com/nus-mtp/steps-networking-module/pull/209) 
->    * [Pull Request #206](https://github.com/nus-mtp/steps-networking-module/pull/206)
+> 1. [Eric](https://github.com/ycewe) - 
+>    * ~~Create specific client-side routes, display data from database~~ 
+>      * [Pull Request #227](https://github.com/nus-mtp/steps-networking-module/pull/227) 
+>      * [Pull Request #225](https://github.com/nus-mtp/steps-networking-module/pull/225) 
+>      * [Pull Request #224](https://github.com/nus-mtp/steps-networking-module/pull/224) 
+>      * [Pull Request #223](https://github.com/nus-mtp/steps-networking-module/pull/223) 
+>      * [Pull Request #218](https://github.com/nus-mtp/steps-networking-module/pull/218) 
+>      * [Pull Request #213](https://github.com/nus-mtp/steps-networking-module/pull/213) 
+>      * [Pull Request #210](https://github.com/nus-mtp/steps-networking-module/pull/210) 
+>      * [Pull Request #209](https://github.com/nus-mtp/steps-networking-module/pull/209) 
+>      * [Pull Request #206](https://github.com/nus-mtp/steps-networking-module/pull/206)
 > 2. [Sean](https://github.com/Sean-Tay) - 
 >    * ~~Adding, updating, refining User, Exhibition and Attendance Routes and Object Classes.~~ 
 >      * [Pull Request #211](https://github.com/nus-mtp/steps-networking-module/pull/211) 
@@ -36,23 +38,28 @@
 >      * [Pull Request #230](https://github.com/nus-mtp/steps-networking-module/pull/230)
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) - 
->    * ~~Update Event Object class and Event routes~~
->    * ~~Updated Message route to create when new object when calling update~~
+>    * ~~Update Event Object class and Event routes.~~
+>    * ~~Updated Message route to create when new object when calling update.~~
 > 5. [Adam](https://github.com/Muhammad-Adam) -
 
 # Week 9
 
-> 1. ~~[Eric](https://github.com/ycewe) - Address some linting Issues for Front End, enable read all events from database to homepage, enable commenting and adding of tags, enable preview of profile when matching and improve responsiveness of preview.~~ 
->    * [Pull Request #188](https://github.com/nus-mtp/steps-networking-module/pull/188) 
->    * [Pull Request #181](https://github.com/nus-mtp/steps-networking-module/pull/181) 
->    * [Pull Request #192](https://github.com/nus-mtp/steps-networking-module/pull/192) 
->    * [Pull Request #194](https://github.com/nus-mtp/steps-networking-module/pull/194) 
->    * [Pull Request #178](https://github.com/nus-mtp/steps-networking-module/pull/178)
-> 2. ~~[Sean](https://github.com/Sean-Tay) - Linted and fixed objectClasses, help setup the Routes for accessing DB information.~~ [Pull Request #197](https://github.com/nus-mtp/steps-networking-module/pull/197). 
->    * User: [Commit `ab96818`](https://github.com/nus-mtp/steps-networking-module/pull/197/commits/ab9681822ff1ed3fed8bf3f64133f575dac1d301)
->    * Exhibition: [Commit `ca90ae8`](https://github.com/nus-mtp/steps-networking-module/pull/197/commits/ca90ae8ed3a43da5742108d38c1a3510974b2503)
-> 3. ~~[Darryl](https://github.com/Vylantze) - Setup Map page.~~ [Pull Request #200](https://github.com/nus-mtp/steps-networking-module/pull/200)
-> 4. [Jean](https://github.com/JeanKoh)
+> 1. [Eric](https://github.com/ycewe) -
+>    * ~~Address some linting Issues for Front End, enable read all events from database to homepage, enable commenting and adding of tags, enable preview of profile when matching and improve responsiveness of preview.~~ 
+>      * [Pull Request #188](https://github.com/nus-mtp/steps-networking-module/pull/188) 
+>      * [Pull Request #181](https://github.com/nus-mtp/steps-networking-module/pull/181) 
+>      * [Pull Request #192](https://github.com/nus-mtp/steps-networking-module/pull/192) 
+>      * [Pull Request #194](https://github.com/nus-mtp/steps-networking-module/pull/194) 
+>      * [Pull Request #178](https://github.com/nus-mtp/steps-networking-module/pull/178)
+> 2. [Sean](https://github.com/Sean-Tay) - 
+>    * ~~Linted and fixed objectClasses, help setup the Routes for accessing DB information.~~ 
+>      * [Pull Request #197](https://github.com/nus-mtp/steps-networking-module/pull/197). 
+>      * User: [Commit `ab96818`](https://github.com/nus-mtp/steps-networking-module/pull/197/commits/ab9681822ff1ed3fed8bf3f64133f575dac1d301)
+>      * Exhibition: [Commit `ca90ae8`](https://github.com/nus-mtp/steps-networking-module/pull/197/commits/ca90ae8ed3a43da5742108d38c1a3510974b2503)
+> 3. [Darryl](https://github.com/Vylantze) - 
+>    * ~~Setup Map page.~~ 
+>      * [Pull Request #200](https://github.com/nus-mtp/steps-networking-module/pull/200)
+> 4. [Jean](https://github.com/JeanKoh) - 
 >    * ~~Help setup the Routes for accessing DB information for Messages, Comments and Events.~~
 >      * [Pull Request #197](https://github.com/nus-mtp/steps-networking-module/pull/197) 
 >      * [Commit `9a6912c`](https://github.com/nus-mtp/steps-networking-module/commit/9a6912c83fbfc59d8b4ac1d63b43eba6abea220b)
@@ -63,14 +70,15 @@
 >      * [Commit `04a0ed0`](https://github.com/nus-mtp/steps-networking-module/commit/04a0ed01dfcacfee4a2923f17ff0ba7632688ecf)
 >    * ~~Linted and fixed disconnection issue for tests~~ 
 >      * [Commit `635ad66`](https://github.com/nus-mtp/steps-networking-module/commit/635ad665ef4dfd7c9d64752b1b903b4ddd81e5f6)
-> 5. ~~[Adam](https://github.com/Muhammad-Adam)
+> 5. ~~[Adam](https://github.com/Muhammad-Adam) - 
 >    * Implemented a filter interface where users can filter out projects based on the taggings. [Issue #143](https://github.com/nus-mtp/steps-networking-module/issues/143).~~ 
 >      * [Commit `3b82ece`](https://github.com/nus-mtp/steps-networking-module/commit/3b82ece77c75144275ae912cd795d130e0ddf64e)
 >      * [Commit `8770406`](https://github.com/nus-mtp/steps-networking-module/commit/87704062811f2c3819efacceae8e73b1aa3f8d68)     
 >      * [Commit `9d894b9`](https://github.com/nus-mtp/steps-networking-module/commit/9d894b901d7388df7bc1a9424ac7abc2483c09c4)
 >    * ~~Implemented a sitemap interface.~~ 
 >      * [Commit `de307b2`](https://github.com/nus-mtp/steps-networking-module/commit/de307b201ec0caa966b80cb1084c5d44c68f52b6)
->    * ~~Fix a bug where the tabs in Homeview are not working. [Issue #195](https://github.com/nus-mtp/steps-networking-module/issues/195).~~ 
+>    * ~~Fix a bug where the tabs in Homeview are not working.~~ 
+>      * [Issue #195](https://github.com/nus-mtp/steps-networking-module/issues/195).
 >      * [Commit `32d15c3`](https://github.com/nus-mtp/steps-networking-module/commit/32d15c307cf20e704abc77cbf4350746660acffc)
 >    * ~~Make dummy events appear at different tabs based on event date.~~ 
 >      * [Commit `10d729a`](https://github.com/nus-mtp/steps-networking-module/commit/10d729a5acf34befdd8740eef0efc413a7f09793)
@@ -82,11 +90,14 @@
 # Week 8
 
 > 1. ~~Finalized on the main theme of our project~~
-> 2. ~~[Eric](https://github.com/ycewe) - Enable event attendance/reasons indication with toggle and create match page with swiping/toggling.~~ 
->    * [Pull Request #161](https://github.com/nus-mtp/steps-networking-module/pull/161) 
->    * [Pull Request #159](https://github.com/nus-mtp/steps-networking-module/pull/159) 
->    * [Pull Request #148](https://github.com/nus-mtp/steps-networking-module/pull/148)
-> 3. ~~[Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB done. Issue [#127](https://github.com/nus-mtp/steps-networking-module/issues/127)~~
+> 2. [Eric](https://github.com/ycewe) - 
+>    * ~~Enable event attendance/reasons indication with toggle and create match page with swiping/toggling.~~ 
+>      * [Pull Request #161](https://github.com/nus-mtp/steps-networking-module/pull/161) 
+>      * [Pull Request #159](https://github.com/nus-mtp/steps-networking-module/pull/159) 
+>      * [Pull Request #148](https://github.com/nus-mtp/steps-networking-module/pull/148)
+> 3. [Sean](https://github.com/Sean-Tay) - 
+>    * ~~Migration of STePs DB Information to our DB done.~~ 
+>      * Issue [#127](https://github.com/nus-mtp/steps-networking-module/issues/127)
 > 4. ~~[Darryl](https://github.com/Vylantze) - Create tabs for chat page [Commit `cf22f29`](https://github.com/nus-mtp/steps-networking-module/commit/cf22f29727de39e841612bbc1d6e6372e08d1e09)~~
 > 5. [Jean](https://github.com/JeanKoh) 
 >    * ~~Updating Object classes for message/comments and their Test case.~~ [Pull Request #184](https://github.com/nus-mtp/steps-networking-module/pull/184/)
@@ -96,20 +107,26 @@
 >      * [Commit `4762c2a`](https://github.com/nus-mtp/steps-networking-module/commit/4762c2a4eb3a8146538d84ae211a0d5247e68f39)
 >    * ~~Testing with dependencies of one object classes to another~~
 >      * [Commit `a2dbce5`](https://github.com/nus-mtp/steps-networking-module/commit/a2dbce508694f824516085f4486250fecca12888)
-> 6. ~~[Adam](https://github.com/Muhammad-Adam) - Refine navbar to change dynamically and to suit our needs. [Issue #125](https://github.com/nus-mtp/steps-networking-module/issues/125).~~ 
+> 6. ~~[Adam](https://github.com/Muhammad-Adam) - Refine navbar to change dynamically and to suit our needs.~~
+>    * [Issue #125](https://github.com/nus-mtp/steps-networking-module/issues/125).
 >    * [Commit `08052cd`](https://github.com/nus-mtp/steps-networking-module/commit/08052cd0bdbae350bff72fd992d6d5c251a435df)
 >    * [Commit `688a9d0`](https://github.com/nus-mtp/steps-networking-module/commit/688a9d0057ee2496687b38d58f9c6d0d30516ef2)
 >    * [Commit `ece8d4a`](https://github.com/nus-mtp/steps-networking-module/commit/ece8d4a052c5497a4eb2a22f7a8412be4fedd7b1)
 
 # Week 7
 
-> 1. ~~[Eric](https://github.com/ycewe) - Fix event page responsiveness & restyle navbar~~ 
->    * [Pull Request #145](https://github.com/nus-mtp/steps-networking-module/pull/145) 
->    * [Pull Request #134](https://github.com/nus-mtp/steps-networking-module/pull/134) 
->    * [Pull Request #141](https://github.com/nus-mtp/steps-networking-module/pull/141) 
->    * [Pull Request #128](https://github.com/nus-mtp/steps-networking-module/pull/128)
-> 2. ~~[Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB. Base Users done. [Issue #127](https://github.com/nus-mtp/steps-networking-module/issues/127)~~
-> 3. ~~[Darryl](https://github.com/Vylantze) Setup Chat Page. [Commit `b13cb8a`](https://github.com/nus-mtp/steps-networking-module/commit/b13cb8a6af4b04f355828f825b6e1f3939033822)~~
+> 1. [Eric](https://github.com/ycewe) - 
+>    * ~~Fix event page responsiveness & restyle navbar.~~
+>      * [Pull Request #145](https://github.com/nus-mtp/steps-networking-module/pull/145) 
+>      * [Pull Request #134](https://github.com/nus-mtp/steps-networking-module/pull/134) 
+>      * [Pull Request #141](https://github.com/nus-mtp/steps-networking-module/pull/141) 
+>      * [Pull Request #128](https://github.com/nus-mtp/steps-networking-module/pull/128)
+> 2. [Sean](https://github.com/Sean-Tay) - 
+>    * ~~Migration of STePs DB Information to our DB. Base Users done.~~ 
+>      * [Issue #127](https://github.com/nus-mtp/steps-networking-module/issues/127)
+> 3. [Darryl](https://github.com/Vylantze) - 
+>    * Setup Chat Page. 
+>      * [Commit `b13cb8a`](https://github.com/nus-mtp/steps-networking-module/commit/b13cb8a6af4b04f355828f825b6e1f3939033822)~~
 > 4. [Jean](https://github.com/JeanKoh) - 
 >    * ~~Create object classes to wrap around mongoose model. / Making Unit test for Object classes.~~ 
 >      * [Commit `9dfcbe2`](https://github.com/nus-mtp/steps-networking-module/commit/9dfcbe27dd397d52c0d695b820f9db240a9a0a8f)
@@ -122,46 +139,65 @@
 
 # Recess Week
 
-> 1. ~~[Eric](https://github.com/ycewe) - Merge authentication files with [Sean](https://github.com/Sean-Tay)'s~~ 
->    * [Pull Request #124](https://github.com/nus-mtp/steps-networking-module/pull/124) 
->    * [Pull Request #116](https://github.com/nus-mtp/steps-networking-module/pull/116)
-> 2. ~~[Sean](https://github.com/Sean-Tay) Setup our database. (Most Schemas done) [Issue #79](https://github.com/nus-mtp/steps-networking-module/issues/79)~~
-> 3. ~~[Darryl](https://github.com/Vylantze) Setup Chat Page. [Commit `b13cb8a`](https://github.com/nus-mtp/steps-networking-module/commit/b13cb8a6af4b04f355828f825b6e1f3939033822)~~
-> 4. ~~[Jean](https://github.com/JeanKoh) - Create object classes to call database.~~ [Commit `ef6c58d`](https://github.com/nus-mtp/steps-networking-module/commit/ef6c58d779d3b9f8af4f6d02064fbc3a920cfb09)
-> 5. ~~[Adam](https://github.com/Muhammad-Adam) Create a mockup template for Homeview page. [Issue #86](https://github.com/nus-mtp/steps-networking-module/issues/86).~~ 
->    * [Commit `2fbc45e`](https://github.com/nus-mtp/steps-networking-module/commit/2fbc45ef4853bccde786b3adfedbe51b48edb8f8)
+> 1. [Eric](https://github.com/ycewe) - 
+>    * ~~Merge authentication files with [Sean](https://github.com/Sean-Tay)'s.~~ 
+>      * [Pull Request #124](https://github.com/nus-mtp/steps-networking-module/pull/124) 
+>      * [Pull Request #116](https://github.com/nus-mtp/steps-networking-module/pull/116)
+> 2. [Sean](https://github.com/Sean-Tay) - 
+>    * Setup our database. (Most Schemas done) 
+>      * [Issue #79](https://github.com/nus-mtp/steps-networking-module/issues/79)~~
+> 3. [Darryl](https://github.com/Vylantze) - 
+>    * Setup Chat Page. 
+>      * [Commit `b13cb8a`](https://github.com/nus-mtp/steps-networking-module/commit/b13cb8a6af4b04f355828f825b6e1f3939033822)~~
+> 4. [Jean](https://github.com/JeanKoh) - 
+>    * ~~Create object classes to call database.~~ 
+>      * [Commit `ef6c58d`](https://github.com/nus-mtp/steps-networking-module/commit/ef6c58d779d3b9f8af4f6d02064fbc3a920cfb09)
+> 5. [Adam](https://github.com/Muhammad-Adam) - 
+>    * ~~Create a mockup template for Homeview page.~~
+>      * [Issue #86](https://github.com/nus-mtp/steps-networking-module/issues/86).
+>      * [Commit `2fbc45e`](https://github.com/nus-mtp/steps-networking-module/commit/2fbc45ef4853bccde786b3adfedbe51b48edb8f8)
 
 # Week 6
 
-> 1. ~~[Eric](https://github.com/ycewe) - Accounts (Login / Logout)~~ 
->    * [Pull Request #91](https://github.com/nus-mtp/steps-networking-module/pull/91) 
->    * [Pull Request #93](https://github.com/nus-mtp/steps-networking-module/pull/93) 
->    * [Pull Request #104](https://github.com/nus-mtp/steps-networking-module/pull/104) 
->    * [Pull Request #108](https://github.com/nus-mtp/steps-networking-module/pull/108) 
->    * [Pull Request #110](https://github.com/nus-mtp/steps-networking-module/pull/110)
-> 2. ~~[Adam](https://github.com/Muhammad-Adam) - Enhanced the layout of the Project page (was called Exhibition page previously). [Issue #81](https://github.com/nus-mtp/steps-networking-module/issues/81).~~ 
->    * [Commit `78a5f7d`](https://github.com/nus-mtp/steps-networking-module/commit/78a5f7dfda70cf0273bdda9bb4d600013ce4f3cb)
->    * [Commit `8089523`](https://github.com/nus-mtp/steps-networking-module/commit/8089523c297b5df57747d4ddac4ee44c9510f1f9)    
->    * [Commit `4c98712`](https://github.com/nus-mtp/steps-networking-module/commit/4c98712076934cdfbf0b8c099e29153c25ffd95a)
->    * [Commit `240629e`](https://github.com/nus-mtp/steps-networking-module/commit/240629e8aa81a5ce157af0d9ecd764a566676c70)
-> 3. ~~[Jean](https://github.com/JeanKoh) - Creation of objectClasses~~ 
->    * [Commit `332ce2a`](https://github.com/nus-mtp/steps-networking-module/commit/332ce2af2a668826a9b3de7fc6a8eb6cf42fa06b)  
->    * [Commit `ca61a55`](https://github.com/nus-mtp/steps-networking-module/commit/ca61a552b98cc9940e41bac2109fba4db35cb424)
+> 1. [Eric](https://github.com/ycewe) - 
+>    * ~~Accounts (Login / Logout)~~ 
+>      * [Pull Request #91](https://github.com/nus-mtp/steps-networking-module/pull/91) 
+>      * [Pull Request #93](https://github.com/nus-mtp/steps-networking-module/pull/93) 
+>      * [Pull Request #104](https://github.com/nus-mtp/steps-networking-module/pull/104) 
+>      * [Pull Request #108](https://github.com/nus-mtp/steps-networking-module/pull/108) 
+>      * [Pull Request #110](https://github.com/nus-mtp/steps-networking-module/pull/110)
+> 2. [Adam](https://github.com/Muhammad-Adam) - 
+>    * ~~Enhanced the layout of the Project page (was called Exhibition page previously).~~
+>      * [Issue #81](https://github.com/nus-mtp/steps-networking-module/issues/81).
+>      * [Commit `78a5f7d`](https://github.com/nus-mtp/steps-networking-module/commit/78a5f7dfda70cf0273bdda9bb4d600013ce4f3cb)
+>      * [Commit `8089523`](https://github.com/nus-mtp/steps-networking-module/commit/8089523c297b5df57747d4ddac4ee44c9510f1f9)    
+>      * [Commit `4c98712`](https://github.com/nus-mtp/steps-networking-module/commit/4c98712076934cdfbf0b8c099e29153c25ffd95a)
+>      * [Commit `240629e`](https://github.com/nus-mtp/steps-networking-module/commit/240629e8aa81a5ce157af0d9ecd764a566676c70)
+> 3. ~~[Jean](https://github.com/JeanKoh) - 
+>    * Creation of objectClasses~~ 
+>      * [Commit `332ce2a`](https://github.com/nus-mtp/steps-networking-module/commit/332ce2af2a668826a9b3de7fc6a8eb6cf42fa06b)  
+>      * [Commit `ca61a55`](https://github.com/nus-mtp/steps-networking-module/commit/ca61a552b98cc9940e41bac2109fba4db35cb424)
 > 4. ~~Event Read.~~
 > 5. ~~User Read.~~
-> 6. Exhibition Read.
+> 6. ~~Exhibition Read.~~
 
 # Week 5
 
-> 1. ~~[Sean](https://github.com/Sean-Tay) - Convert given DB format into ER Diagram specified format.~~ (Delayed to after Setup DB)
-> 2. ~~[Eric](https://github.com/ycewe) - Create a mockup template for User Profile page.~~ 
->    * [Pull Request #90](https://github.com/nus-mtp/steps-networking-module/pull/90) 
->    * [Pull Request #88](https://github.com/nus-mtp/steps-networking-module/pull/88) 
->    * [Pull Request #78](https://github.com/nus-mtp/steps-networking-module/pull/78)
-> 3. ~~[Adam](https://github.com/Muhammad-Adam) - Create a mockup template for Exhibition page. [Issue #81](https://github.com/nus-mtp/steps-networking-module/issues/81).~~ 
->    * [Commit `7816070`](https://github.com/nus-mtp/steps-networking-module/commit/7816070e68760568d92379375f6409609446ce89)
-> 4. ~~[Darryl](https://github.com/Vylantze) - Research PM Library.~~ (Not using any)
-> 5. ~~[Jean](https://github.com/JeanKoh) - Do Matching logic. Update: Not relevant at this time~~
+> 1. [Sean](https://github.com/Sean-Tay) - 
+>    * Convert given DB format into ER Diagram specified format.(Delayed to after Setup DB)~~
+> 2. [Eric](https://github.com/ycewe) - 
+>    * ~~Create a mockup template for User Profile page.~~ 
+>      * [Pull Request #90](https://github.com/nus-mtp/steps-networking-module/pull/90) 
+>      * [Pull Request #88](https://github.com/nus-mtp/steps-networking-module/pull/88) 
+>      * [Pull Request #78](https://github.com/nus-mtp/steps-networking-module/pull/78)
+> 3. [Adam](https://github.com/Muhammad-Adam) - 
+>    * ~~Create a mockup template for Exhibition page.~~ 
+>      * [Issue #81](https://github.com/nus-mtp/steps-networking-module/issues/81).
+>      * [Commit `7816070`](https://github.com/nus-mtp/steps-networking-module/commit/7816070e68760568d92379375f6409609446ce89)
+> 4. [Darryl](https://github.com/Vylantze) - 
+>    * ~~Research PM Library. (Not using any)~~
+> 5. [Jean](https://github.com/JeanKoh) - 
+>    * ~~Do Matching logic. Update: Not relevant at this time~~
 
 # Mid Week 4 Thursday
 
