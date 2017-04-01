@@ -236,7 +236,7 @@
 > 9. [Jean](https://github.com/JeanKoh) [Sean](https://github.com/Sean-Tay) - 
 >    * Finish up React Part 2.
 > 10. [Adam](https://github.com/Muhammad-Adam) - 
->    * ~~Create Short-Term Milestones.~~
+>      * ~~Create Short-Term Milestones.~~
 > 11. ~~Add Travis and Heroku integration to Repo.~~
 
 # Week 3 
