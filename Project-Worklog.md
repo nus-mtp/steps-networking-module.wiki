@@ -72,7 +72,7 @@
 >      * [Commit `635ad66`](https://github.com/nus-mtp/steps-networking-module/commit/635ad665ef4dfd7c9d64752b1b903b4ddd81e5f6)
 > 5. [Adam](https://github.com/Muhammad-Adam) - 
 >    * ~~Implemented a filter interface where users can filter out projects based on the taggings.~~ 
->      * [Issue #143](https://github.com/nus-mtp/steps-networking-module/issues/143).~~ 
+>      * [Issue #143](https://github.com/nus-mtp/steps-networking-module/issues/143).
 >      * [Commit `3b82ece`](https://github.com/nus-mtp/steps-networking-module/commit/3b82ece77c75144275ae912cd795d130e0ddf64e)
 >      * [Commit `8770406`](https://github.com/nus-mtp/steps-networking-module/commit/87704062811f2c3819efacceae8e73b1aa3f8d68)     
 >      * [Commit `9d894b9`](https://github.com/nus-mtp/steps-networking-module/commit/9d894b901d7388df7bc1a9424ac7abc2483c09c4)
@@ -100,7 +100,7 @@
 >    * ~~Migration of STePs DB Information to our DB done.~~ 
 >      * Issue [#127](https://github.com/nus-mtp/steps-networking-module/issues/127)
 > 4. ~~[Darryl](https://github.com/Vylantze) - Create tabs for chat page [Commit `cf22f29`](https://github.com/nus-mtp/steps-networking-module/commit/cf22f29727de39e841612bbc1d6e6372e08d1e09)~~
-> 5. [Jean](https://github.com/JeanKoh) 
+> 5. [Jean](https://github.com/JeanKoh) - 
 >    * ~~Updating Object classes for message/comments and their Test case.~~ [Pull Request #184](https://github.com/nus-mtp/steps-networking-module/pull/184/)
 >    * ~~Updated objectClasses and reformatted test cases~~ 
 >      * [Commit `dc6f718`](https://github.com/nus-mtp/steps-networking-module/commit/dc6f718f492c64fdef483767b7da4dcd575b24b6)  
@@ -108,11 +108,12 @@
 >      * [Commit `4762c2a`](https://github.com/nus-mtp/steps-networking-module/commit/4762c2a4eb3a8146538d84ae211a0d5247e68f39)
 >    * ~~Testing with dependencies of one object classes to another~~
 >      * [Commit `a2dbce5`](https://github.com/nus-mtp/steps-networking-module/commit/a2dbce508694f824516085f4486250fecca12888)
-> 6. ~~[Adam](https://github.com/Muhammad-Adam) - Refine navbar to change dynamically and to suit our needs.~~
->    * [Issue #125](https://github.com/nus-mtp/steps-networking-module/issues/125).
->    * [Commit `08052cd`](https://github.com/nus-mtp/steps-networking-module/commit/08052cd0bdbae350bff72fd992d6d5c251a435df)
->    * [Commit `688a9d0`](https://github.com/nus-mtp/steps-networking-module/commit/688a9d0057ee2496687b38d58f9c6d0d30516ef2)
->    * [Commit `ece8d4a`](https://github.com/nus-mtp/steps-networking-module/commit/ece8d4a052c5497a4eb2a22f7a8412be4fedd7b1)
+> 6. ~~[Adam](https://github.com/Muhammad-Adam) - 
+>    * Refine navbar to change dynamically and to suit our needs.~~
+>      * [Issue #125](https://github.com/nus-mtp/steps-networking-module/issues/125).
+>      * [Commit `08052cd`](https://github.com/nus-mtp/steps-networking-module/commit/08052cd0bdbae350bff72fd992d6d5c251a435df)
+>      * [Commit `688a9d0`](https://github.com/nus-mtp/steps-networking-module/commit/688a9d0057ee2496687b38d58f9c6d0d30516ef2)
+>      * [Commit `ece8d4a`](https://github.com/nus-mtp/steps-networking-module/commit/ece8d4a052c5497a4eb2a22f7a8412be4fedd7b1)
 
 # Week 7
 
@@ -133,7 +134,8 @@
 >      * [Commit `9dfcbe2`](https://github.com/nus-mtp/steps-networking-module/commit/9dfcbe27dd397d52c0d695b820f9db240a9a0a8f)
 >      * [Commit `4902685`](https://github.com/nus-mtp/steps-networking-module/commit/49026853757ae2079f3e7ddf5bbe184bc597e734)
 >      * [Commit `92b1820`](https://github.com/nus-mtp/steps-networking-module/commit/92b1820967464978932d96ee6436b65adb73635b)
-> 5. ~~[Adam](https://github.com/Muhammad-Adam) - Adding more functionalities to the Homeview page.~~ 
+> 5. [Adam](https://github.com/Muhammad-Adam) - 
+>    * ~~Adding more functionalities to the Homeview page.~~ 
 >      * [Commit `0d1f3fb`](https://github.com/nus-mtp/steps-networking-module/commit/0d1f3fb0c5c46e2b8bc62aa98a7ff20885e13dc9)
 >      * [Commit `851d739`](https://github.com/nus-mtp/steps-networking-module/commit/851d739c42966e4771ed6f2ce93733c2301d55a4)
 >      * [Commit `c5843e8`](https://github.com/nus-mtp/steps-networking-module/commit/c5843e8e25cd50a477228b94b228754237dc60fe)
@@ -145,10 +147,10 @@
 >      * [Pull Request #124](https://github.com/nus-mtp/steps-networking-module/pull/124) 
 >      * [Pull Request #116](https://github.com/nus-mtp/steps-networking-module/pull/116)
 > 2. [Sean](https://github.com/Sean-Tay) - 
->    * Setup our database. (Most Schemas done) 
+>    * ~~Setup our database. (Most Schemas done)~~
 >      * [Issue #79](https://github.com/nus-mtp/steps-networking-module/issues/79)~~
 > 3. [Darryl](https://github.com/Vylantze) - 
->    * Setup Chat Page. 
+>    * ~~Setup Chat Page.~~ 
 >      * [Commit `b13cb8a`](https://github.com/nus-mtp/steps-networking-module/commit/b13cb8a6af4b04f355828f825b6e1f3939033822)~~
 > 4. [Jean](https://github.com/JeanKoh) - 
 >    * ~~Create object classes to call database.~~ 
