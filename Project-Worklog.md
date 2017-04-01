@@ -213,28 +213,29 @@
 # Week 4
 
 > 1. ~~Finalize UI Layout.~~
->   * ~~[Sean](https://github.com/Sean-Tay) - Event, Profile Page~~
->   * ~~[Darryl](https://github.com/Vylantze) - Event Layout Page~~
->   * ~~[Jean](https://github.com/JeanKoh) - Home Page~~
->   * ~~[Eric](https://github.com/ycewe) - Profile, PM, and Password Page~~
->   * ~~[Adam](https://github.com/Muhammad-Adam) - Home Page and Profile~~
+>    * ~~[Sean](https://github.com/Sean-Tay) - Event, Profile Page~~
+>    * ~~[Darryl](https://github.com/Vylantze) - Event Layout Page~~
+>    * ~~[Jean](https://github.com/JeanKoh) - Home Page~~
+>    * ~~[Eric](https://github.com/ycewe) - Profile, PM, and Password Page~~
+>    * ~~[Adam](https://github.com/Muhammad-Adam) - Home Page and Profile~~
 > 2. ~~Decide on High Level Software Architecture of Project.~~
 > 3. [Adam](https://github.com/Muhammad-Adam) - 
 >    * ~~Fully import all User Stories into the Software Requirements.~~
 > 4. [Sean](https://github.com/Sean-Tay) - 
->    * Digitize Architecture and put in Developer Guide.
+>    * ~~Digitize Architecture and put in Developer Guide.~~
 > 5. [Adam](https://github.com/Muhammad-Adam) - 
->    * Review and Redefine User Stories and Issues if necessary.
+>    * ~~Review and Redefine User Stories and Issues if necessary.~~
 > 6. [Darryl](https://github.com/Vylantze) - 
->    * Clean up Github Issues.
+>    * ~~Clean up Github Issues.~~
 > 7. [Jean](https://github.com/JeanKoh) - 
->    * Add Matches, Tags, and Admin Views to mockup UI.
+>    * ~~Add Matches, Tags, and Admin Views to mockup UI.~~
 > 8. [Eric](https://github.com/ycewe) - 
->    * Setup base build for Github Repo. 
+>    * ~~Setup base build for Github Repo.~~
 >      * [Pull Request #31](https://github.com/nus-mtp/steps-networking-module/pull/31)
 > 9. [Jean](https://github.com/JeanKoh) [Sean](https://github.com/Sean-Tay) - 
 >    * Finish up React Part 2.
-> 10. [Adam](https://github.com/Muhammad-Adam) - Create Short-Term Milestones.
+> 10. [Adam](https://github.com/Muhammad-Adam) - 
+>    * ~~Create Short-Term Milestones.~~
 > 11. ~~Add Travis and Heroku integration to Repo.~~
 
 # Week 3 
