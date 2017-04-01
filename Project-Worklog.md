@@ -195,7 +195,7 @@
 # Week 5
 
 > 1. [Sean](https://github.com/Sean-Tay) - 
->    * Convert given DB format into ER Diagram specified format.(Delayed to after Setup DB)~~
+>    * ~~Convert given DB format into ER Diagram specified format.(Delayed to after Setup DB)~~
 > 2. [Eric](https://github.com/ycewe) - 
 >    * ~~Create a mockup template for User Profile page.~~ 
 >      * [Pull Request #90](https://github.com/nus-mtp/steps-networking-module/pull/90) 
