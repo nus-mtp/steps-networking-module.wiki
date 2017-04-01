@@ -4,11 +4,11 @@
 > 2. [Sean](https://github.com/Sean-Tay) - 
 >    * Add an activeStepsConverterScript - which only converts information from the currently active Event. Issue [#232](https://github.com/nus-mtp/steps-networking-module/issues/232)
 >    * Further refining routes. 
->     * [Pull Request #234](https://github.com/nus-mtp/steps-networking-module/pull/234) 
->     * [Pull Request #237](https://github.com/nus-mtp/steps-networking-module/pull/237) 
->     * [Pull Request #239](https://github.com/nus-mtp/steps-networking-module/pull/239) 
->     * [Pull Request #242](https://github.com/nus-mtp/steps-networking-module/pull/242) 
->     * [Pull Request #244](https://github.com/nus-mtp/steps-networking-module/pull/244)
+>      * [Pull Request #234](https://github.com/nus-mtp/steps-networking-module/pull/234) 
+>      * [Pull Request #237](https://github.com/nus-mtp/steps-networking-module/pull/237) 
+>      * [Pull Request #239](https://github.com/nus-mtp/steps-networking-module/pull/239) 
+>      * [Pull Request #242](https://github.com/nus-mtp/steps-networking-module/pull/242) 
+>      * [Pull Request #244](https://github.com/nus-mtp/steps-networking-module/pull/244)
 >    * Further optimizing Backend.
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) - socket.io server side for message
