@@ -1,6 +1,15 @@
 # Week 11
 
 > 1. [Eric](https://github.com/ycewe) - 
+>    * ~~Debug UI issues, read and write comments to database, implement functional search.~~
+>      * [Pull Request #240](https://github.com/nus-mtp/steps-networking-module/pull/240) 
+>      * [Pull Request #245](https://github.com/nus-mtp/steps-networking-module/pull/245) 
+>      * [Pull Request #253](https://github.com/nus-mtp/steps-networking-module/pull/253) 
+>      * [Pull Request #258](https://github.com/nus-mtp/steps-networking-module/pull/258) 
+>      * [Pull Request #264](https://github.com/nus-mtp/steps-networking-module/pull/264)
+>      * [Pull Request #265](https://github.com/nus-mtp/steps-networking-module/pull/265)
+>      * [Pull Request #266](https://github.com/nus-mtp/steps-networking-module/pull/266)
+>      * [Pull Request #269](https://github.com/nus-mtp/steps-networking-module/pull/269)
 > 2. [Sean](https://github.com/Sean-Tay) - 
 >    * ~~Add an activeStepsConverterScript, which only converts information from the currently active Event.~~
 >      * [Issue #232](https://github.com/nus-mtp/steps-networking-module/issues/232)
