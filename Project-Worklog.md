@@ -13,6 +13,7 @@
 >    * Removed exposed database credentials.
 >      * [Issue #254](https://github.com/nus-mtp/steps-networking-module/issues/254)
 >      * [Pull Request #255](https://github.com/nus-mtp/steps-networking-module/pull/255)
+>    * Neatened worklog format.
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) - socket.io server side for message
 > 5. [Adam](https://github.com/Muhammad-Adam) -
