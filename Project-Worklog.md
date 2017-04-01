@@ -176,8 +176,8 @@
 >      * [Commit `8089523`](https://github.com/nus-mtp/steps-networking-module/commit/8089523c297b5df57747d4ddac4ee44c9510f1f9)    
 >      * [Commit `4c98712`](https://github.com/nus-mtp/steps-networking-module/commit/4c98712076934cdfbf0b8c099e29153c25ffd95a)
 >      * [Commit `240629e`](https://github.com/nus-mtp/steps-networking-module/commit/240629e8aa81a5ce157af0d9ecd764a566676c70)
-> 3. ~~[Jean](https://github.com/JeanKoh) - 
->    * Creation of objectClasses~~ 
+> 3. [Jean](https://github.com/JeanKoh) - 
+>    * ~~Creation of objectClasses~~ 
 >      * [Commit `332ce2a`](https://github.com/nus-mtp/steps-networking-module/commit/332ce2af2a668826a9b3de7fc6a8eb6cf42fa06b)  
 >      * [Commit `ca61a55`](https://github.com/nus-mtp/steps-networking-module/commit/ca61a552b98cc9940e41bac2109fba4db35cb424)
 > 4. ~~Event Read.~~
