@@ -152,10 +152,10 @@
 >      * [Pull Request #116](https://github.com/nus-mtp/steps-networking-module/pull/116)
 > 2. [Sean](https://github.com/Sean-Tay) - 
 >    * ~~Setup our database. (Most Schemas done)~~
->      * [Issue #79](https://github.com/nus-mtp/steps-networking-module/issues/79)~~
+>      * [Issue #79](https://github.com/nus-mtp/steps-networking-module/issues/79)
 > 3. [Darryl](https://github.com/Vylantze) - 
 >    * ~~Setup Chat Page.~~ 
->      * [Commit `b13cb8a`](https://github.com/nus-mtp/steps-networking-module/commit/b13cb8a6af4b04f355828f825b6e1f3939033822)~~
+>      * [Commit `b13cb8a`](https://github.com/nus-mtp/steps-networking-module/commit/b13cb8a6af4b04f355828f825b6e1f3939033822)
 > 4. [Jean](https://github.com/JeanKoh) - 
 >    * ~~Create object classes to call database.~~ 
 >      * [Commit `ef6c58d`](https://github.com/nus-mtp/steps-networking-module/commit/ef6c58d779d3b9f8af4f6d02064fbc3a920cfb09)
