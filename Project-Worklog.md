@@ -80,7 +80,7 @@
 > 1. ~~Finalized on the main theme of our project~~
 > 2. ~~[Eric](https://github.com/ycewe) - Enable event attendance/reasons indication with toggle and create match page with swiping/toggling.~~ 
 >    * [Pull Request #161](https://github.com/nus-mtp/steps-networking-module/pull/161) 
->    * [Pull Request #159](https://github.com/nus-mtp/steps-networking-module/pull/159 ) 
+>    * [Pull Request #159](https://github.com/nus-mtp/steps-networking-module/pull/159) 
 >    * [Pull Request #148](https://github.com/nus-mtp/steps-networking-module/pull/148)
 > 3. ~~[Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB done. Issue [#127](https://github.com/nus-mtp/steps-networking-module/issues/127)~~
 > 4. ~~[Darryl](https://github.com/Vylantze) - Create tabs for chat page [Commit `cf22f29`](https://github.com/nus-mtp/steps-networking-module/commit/cf22f29727de39e841612bbc1d6e6372e08d1e09)~~
@@ -106,9 +106,9 @@
 >    * [Pull Request #128](https://github.com/nus-mtp/steps-networking-module/pull/128)
 > 2. ~~[Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB. Base Users done. [Issue #127](https://github.com/nus-mtp/steps-networking-module/issues/127)~~
 > 3. ~~[Darryl](https://github.com/Vylantze) Setup Chat Page. [Commit 'b13cb8a'](https://github.com/nus-mtp/steps-networking-module/commit/b13cb8a6af4b04f355828f825b6e1f3939033822)~~
-> 4. ~~[Jean](https://github.com/JeanKoh) - 
->    * Create object classes to wrap around mongoose model. / Making Unit test for Object classes.~~ 
->      * [Commit `9dfcbe2`]   (https://github.com/nus-mtp/steps-networking-module/commit/9dfcbe27dd397d52c0d695b820f9db240a9a0a8f)
+> 4. [Jean](https://github.com/JeanKoh) - 
+>    * ~~Create object classes to wrap around mongoose model. / Making Unit test for Object classes.~~ 
+>      * [Commit `9dfcbe2`](https://github.com/nus-mtp/steps-networking-module/commit/9dfcbe27dd397d52c0d695b820f9db240a9a0a8f)
 >      * [Commit `4902685`](https://github.com/nus-mtp/steps-networking-module/commit/49026853757ae2079f3e7ddf5bbe184bc597e734)
 >      * [Commit `92b1820`](https://github.com/nus-mtp/steps-networking-module/commit/92b1820967464978932d96ee6436b65adb73635b)
 > 5. ~~[Adam](https://github.com/Muhammad-Adam) - Adding more functionalities to the Homeview page.~~ 
