@@ -100,9 +100,9 @@
 > 3. [Sean](https://github.com/Sean-Tay) - 
 >    * ~~Migration of STePs DB Information to our DB done.~~ 
 >      * [Issue #127](https://github.com/nus-mtp/steps-networking-module/issues/127)
-> 4. ~~[Darryl](https://github.com/Vylantze) - 
+> 4. [Darryl](https://github.com/Vylantze) - 
 >    * ~~Create tabs for chat page~~ 
->      * [Commit `cf22f29`](https://github.com/nus-mtp/steps-networking-module/commit/cf22f29727de39e841612bbc1d6e6372e08d1e09)~~
+>      * [Commit `cf22f29`](https://github.com/nus-mtp/steps-networking-module/commit/cf22f29727de39e841612bbc1d6e6372e08d1e09)
 > 5. [Jean](https://github.com/JeanKoh) - 
 >    * ~~Updating Object classes for message/comments and their Test case.~~ 
 >      * [Pull Request #184](https://github.com/nus-mtp/steps-networking-module/pull/184/)
