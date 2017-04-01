@@ -85,7 +85,7 @@
 > 3. ~~[Sean](https://github.com/Sean-Tay) - Migration of STePs DB Information to our DB done. Issue [#127](https://github.com/nus-mtp/steps-networking-module/issues/127)~~
 > 4. ~~[Darryl](https://github.com/Vylantze) - Create tabs for chat page [Commit `cf22f29`](https://github.com/nus-mtp/steps-networking-module/commit/cf22f29727de39e841612bbc1d6e6372e08d1e09)~~
 > 5. [Jean](https://github.com/JeanKoh) 
->    * ~~updating Object classes for message/comments and their Test case.~~ [Pull Request #184](https://github.com/nus-mtp/steps-networking-module/pull/184/)
+>    * ~~Updating Object classes for message/comments and their Test case.~~ [Pull Request #184](https://github.com/nus-mtp/steps-networking-module/pull/184/)
 >    * ~~Updated objectClasses and reformatted test cases~~ 
 >      * [Commit `dc6f718`](https://github.com/nus-mtp/steps-networking-module/commit/dc6f718f492c64fdef483767b7da4dcd575b24b6)  
 >      * [Commit `167f612`](https://github.com/nus-mtp/steps-networking-module/commit/167f612887f876ba6fceb999649c6ac394fe388e)     
