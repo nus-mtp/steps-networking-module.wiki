@@ -108,8 +108,8 @@
 >      * [Commit `4762c2a`](https://github.com/nus-mtp/steps-networking-module/commit/4762c2a4eb3a8146538d84ae211a0d5247e68f39)
 >    * ~~Testing with dependencies of one object classes to another~~
 >      * [Commit `a2dbce5`](https://github.com/nus-mtp/steps-networking-module/commit/a2dbce508694f824516085f4486250fecca12888)
-> 6. ~~[Adam](https://github.com/Muhammad-Adam) - 
->    * Refine navbar to change dynamically and to suit our needs.~~
+> 6. [Adam](https://github.com/Muhammad-Adam) - 
+>    * ~~Refine navbar to change dynamically and to suit our needs.~~
 >      * [Issue #125](https://github.com/nus-mtp/steps-networking-module/issues/125).
 >      * [Commit `08052cd`](https://github.com/nus-mtp/steps-networking-module/commit/08052cd0bdbae350bff72fd992d6d5c251a435df)
 >      * [Commit `688a9d0`](https://github.com/nus-mtp/steps-networking-module/commit/688a9d0057ee2496687b38d58f9c6d0d30516ef2)
