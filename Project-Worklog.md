@@ -10,7 +10,9 @@
 >      * [Pull Request #239](https://github.com/nus-mtp/steps-networking-module/pull/239) 
 >      * [Pull Request #242](https://github.com/nus-mtp/steps-networking-module/pull/242) 
 >      * [Pull Request #244](https://github.com/nus-mtp/steps-networking-module/pull/244)
->    * Further optimizing Backend.
+>    * Removed exposed database credentials.
+>      * [Issue #254](https://github.com/nus-mtp/steps-networking-module/issues/254)
+>      * [Pull Request #255](https://github.com/nus-mtp/steps-networking-module/pull/255)
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) - socket.io server side for message
 > 5. [Adam](https://github.com/Muhammad-Adam) -
