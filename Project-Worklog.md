@@ -19,10 +19,10 @@
 >      * [Pull Request #239](https://github.com/nus-mtp/steps-networking-module/pull/239) 
 >      * [Pull Request #242](https://github.com/nus-mtp/steps-networking-module/pull/242) 
 >      * [Pull Request #244](https://github.com/nus-mtp/steps-networking-module/pull/244)
->    * Removed exposed database credentials.
+>    * ~~Removed exposed database credentials.~~
 >      * [Issue #254](https://github.com/nus-mtp/steps-networking-module/issues/254)
 >      * [Pull Request #255](https://github.com/nus-mtp/steps-networking-module/pull/255)
->    * Neatened worklog format.
+>    * ~~Neatened worklog format.~~
 >      * From [Revision](https://github.com/nus-mtp/steps-networking-module/wiki/Project-Worklog/fd68c3e26cd6f3745d52c091cdf6e5e5b622d34d) To [Revision](https://github.com/nus-mtp/steps-networking-module/wiki/Project-Worklog/b91b294d3d9404dbc9b96d982e2dfe927be9599a)
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) - 
