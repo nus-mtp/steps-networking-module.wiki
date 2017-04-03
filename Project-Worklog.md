@@ -26,7 +26,8 @@
 >      * From [Revision](https://github.com/nus-mtp/steps-networking-module/wiki/Project-Worklog/fd68c3e26cd6f3745d52c091cdf6e5e5b622d34d) To [Revision](https://github.com/nus-mtp/steps-networking-module/wiki/Project-Worklog/b91b294d3d9404dbc9b96d982e2dfe927be9599a)
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) - 
->    * Added socket.io server side for Messages.
+>    * ~~Added socket.io server side for Messages.~~
+>      * [Pull Request #250](https://github.com/nus-mtp/steps-networking-module/pull/250)
 > 5. [Adam](https://github.com/Muhammad-Adam) -
 
 # Week 10
