@@ -55,6 +55,8 @@
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) - 
 >    * ~~Update Event Object class and Event routes.~~
+>    * ~~Updated test cases~~
+>      * [Commit `82a7c0a`](https://github.com/nus-mtp/steps-networking-module/commit/82a7c0a9b9803d99bb9a30de20dfd78427fb5ac3)
 >    * ~~Updated Message route to create when new object when calling update.~~
 > 5. [Adam](https://github.com/Muhammad-Adam) -
 
