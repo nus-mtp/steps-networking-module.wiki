@@ -1,3 +1,15 @@
+# Week 12
+
+> 1. [Eric](https://github.com/ycewe) - 
+> 2. [Sean](https://github.com/Sean-Tay) - 
+>    * Tweak backend implementation.
+>      * [Pull Request #293](https://github.com/nus-mtp/steps-networking-module/pull/293)
+>    * Fix backend bugs.
+>      * [Pull Request #296](https://github.com/nus-mtp/steps-networking-module/pull/296)
+> 3. [Darryl](https://github.com/Vylantze) - 
+> 4. [Jean](https://github.com/JeanKoh) -
+> 5. [Adam](https://github.com/Muhammad-Adam) -
+
 # Week 11
 
 > 1. [Eric](https://github.com/ycewe) - 
