@@ -10,6 +10,7 @@
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) -
 >    * ~~Appended bookedmarked users into return array in messageSocket~~
+>    * Bug finding...
 >    * Poster making
 > 5. [Adam](https://github.com/Muhammad-Adam) -
 
