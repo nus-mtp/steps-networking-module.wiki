@@ -8,6 +8,8 @@
 >      * [Pull Request #296](https://github.com/nus-mtp/steps-networking-module/pull/296)
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) -
+>    * ~~Appended bookedmarked users into return array in messageSocket~~
+>    * Poster making
 > 5. [Adam](https://github.com/Muhammad-Adam) -
 
 # Week 11
