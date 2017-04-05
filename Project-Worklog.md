@@ -2,7 +2,7 @@
 
 > 1. [Eric](https://github.com/ycewe) - 
 > 2. [Sean](https://github.com/Sean-Tay) - 
->    * Ensure Routes that edit User related information do some sort of check before allowing the edit.
+>    * Ensure Routes that edit User related information authorize User first before conducting the operation.
 >    * Tweak backend implementation.
 >      * [Pull Request #293](https://github.com/nus-mtp/steps-networking-module/pull/293)
 >    * Fix backend bugs.
