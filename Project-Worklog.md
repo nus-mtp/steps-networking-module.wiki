@@ -8,6 +8,7 @@
 >    * Tweak backend implementation.
 >      * [Pull Request #293](https://github.com/nus-mtp/steps-networking-module/pull/293)
 >    * Fix backend bugs.
+>      * [Issue #295](https://github.com/nus-mtp/steps-networking-module/issues/295)
 >      * [Pull Request #296](https://github.com/nus-mtp/steps-networking-module/pull/296)
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) -
