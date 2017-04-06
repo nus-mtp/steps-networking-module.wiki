@@ -13,9 +13,11 @@
 >      * [Pull Request #296](https://github.com/nus-mtp/steps-networking-module/pull/296)
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) -
->    * ~~Appended bookedmarked users into return array in messageSocket~~
+>    * ~~Appended bookmarked users into return array in messageSocket~~
+>    * ~~Added authorization into messageSocket~~
+>    * ~~backend locking toggle for users who are exhibiting in an event~~
 >    * Bug finding...
->    * Poster making
+>    * ~~Poster making~~
 > 5. [Adam](https://github.com/Muhammad-Adam) -
 
 # Week 11
