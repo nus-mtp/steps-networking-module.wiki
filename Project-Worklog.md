@@ -11,13 +11,13 @@
 
 > 1. [Eric](https://github.com/ycewe) - 
 > 2. [Sean](https://github.com/Sean-Tay) - 
->    * Ensure Routes that edit User related information authorize User first before conducting the operation.
+>    * ~~Ensure Routes that edit User related information authorize User first before conducting the operation.~~
 >      * [Issue #275](https://github.com/nus-mtp/steps-networking-module/issues/275)
 >      * [Pull Request #318](https://github.com/nus-mtp/steps-networking-module/pull/318)
->    * Tweak backend implementation.
+>    * ~~Tweak backend implementation.~~
 >      * [Pull Request #293](https://github.com/nus-mtp/steps-networking-module/pull/293)
 >      * [Issue #307](https://github.com/nus-mtp/steps-networking-module/issues/307)
->    * Fix backend bugs.
+>    * ~~Fix backend bugs.~~
 >      * [Issue #295](https://github.com/nus-mtp/steps-networking-module/issues/295)
 >      * [Pull Request #296](https://github.com/nus-mtp/steps-networking-module/pull/296)
 > 3. [Darryl](https://github.com/Vylantze) - 
@@ -44,7 +44,7 @@
 > 2. [Sean](https://github.com/Sean-Tay) - 
 >    * ~~Add an activeStepsConverterScript, which only converts information from the currently active Event.~~
 >      * [Issue #232](https://github.com/nus-mtp/steps-networking-module/issues/232)
->    * Further refining routes. 
+>    * ~~Further refining routes.~~
 >      * [Pull Request #234](https://github.com/nus-mtp/steps-networking-module/pull/234) 
 >      * [Pull Request #237](https://github.com/nus-mtp/steps-networking-module/pull/237) 
 >      * [Pull Request #239](https://github.com/nus-mtp/steps-networking-module/pull/239) 
