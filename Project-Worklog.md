@@ -3,6 +3,7 @@
 > 1. [Eric](https://github.com/ycewe) - 
 > 2. [Sean](https://github.com/Sean-Tay) - 
 >    * Setup Vagrant Environment.
+>    * Documentation.
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) -
 > 5. [Adam](https://github.com/Muhammad-Adam) -
