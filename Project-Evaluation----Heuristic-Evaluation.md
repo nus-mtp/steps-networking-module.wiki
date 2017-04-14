@@ -41,7 +41,7 @@ We have grouped our general responses under the 10 heuristics given in Lecture:
 * Good Points:
   * Design is minimalist, with no unnecessary gradients.
 * Bad Points:
-  * No aesthetic appeal.
+  * Low aesthetic appeal.
 #### Help users recognize, diagnose, and recover from errors
 * Good Points:
   * Feedback is given on the Login and Signup Views to help Users enter valid information which passes security and integrity criteria.
