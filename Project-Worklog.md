@@ -1,6 +1,12 @@
 # Week 13
 
 > 1. [Eric](https://github.com/ycewe) - 
+>    * ~~Documentation, create logo, restyle pages, lint and refactor client side code~~ 
+>      * [Pull Request #372](https://github.com/nus-mtp/steps-networking-module/pull/372) 
+>      * [Pull Request #371](https://github.com/nus-mtp/steps-networking-module/pull/371) 
+>      * [Pull Request #370](https://github.com/nus-mtp/steps-networking-module/pull/370) 
+>      * [Pull Request #350](https://github.com/nus-mtp/steps-networking-module/pull/348) 
+>      * [Pull Request #346](https://github.com/nus-mtp/steps-networking-module/pull/346) 
 > 2. [Sean](https://github.com/Sean-Tay) - 
 >    * Setup Vagrant Environment.
 >    * Documentation.
@@ -16,6 +22,23 @@
 # Week 12
 
 > 1. [Eric](https://github.com/ycewe) - 
+>    * ~~Improve application visual aspects, debug and refactor code~~ 
+>      * [Pull Request #335](https://github.com/nus-mtp/steps-networking-module/pull/335) 
+>      * [Pull Request #327](https://github.com/nus-mtp/steps-networking-module/pull/327) 
+>      * [Pull Request #324](https://github.com/nus-mtp/steps-networking-module/pull/324) 
+>      * [Pull Request #322](https://github.com/nus-mtp/steps-networking-module/pull/322) 
+>      * [Pull Request #320](https://github.com/nus-mtp/steps-networking-module/pull/320) 
+>      * [Pull Request #311](https://github.com/nus-mtp/steps-networking-module/pull/311) 
+>      * [Pull Request #309](https://github.com/nus-mtp/steps-networking-module/pull/309) 
+>      * [Pull Request #305](https://github.com/nus-mtp/steps-networking-module/pull/305) 
+>      * [Pull Request #304](https://github.com/nus-mtp/steps-networking-module/pull/304) 
+>      * [Pull Request #302](https://github.com/nus-mtp/steps-networking-module/pull/302) 
+>      * [Pull Request #298](https://github.com/nus-mtp/steps-networking-module/pull/298) 
+>      * [Pull Request #294](https://github.com/nus-mtp/steps-networking-module/pull/294) 
+>      * [Pull Request #289](https://github.com/nus-mtp/steps-networking-module/pull/289) 
+>      * [Pull Request #277](https://github.com/nus-mtp/steps-networking-module/pull/277) 
+>      * [Pull Request #276](https://github.com/nus-mtp/steps-networking-module/pull/276) 
+>      * [Pull Request #273](https://github.com/nus-mtp/steps-networking-module/pull/273) 
 > 2. [Sean](https://github.com/Sean-Tay) - 
 >    * ~~Ensure Routes that edit User related information authorize User first before conducting the operation.~~
 >      * [Issue #275](https://github.com/nus-mtp/steps-networking-module/issues/275)
