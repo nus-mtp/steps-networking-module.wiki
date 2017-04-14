@@ -3,12 +3,13 @@
 The purpose of this page is to record our consolidated self-reflections and judgement about the interface design of this App. 
 
 We have grouped our general responses under the 10 heuristics given in Lecture:
+
 #### Visibility Of System Status
 * Good Points:
   * Adequately fast response time in providing feedback.
 * Bad Points:
   * Minimal and not so obvious feedback.
-* Unclear state of navigation when User has ventured deep into the Application.
+  * Unclear state of navigation when User has ventured deep into the Application.
 #### Match Between System And The Real World
 * Good Points:
   * Login, Logout, Create Account, Profile, Search are all commonly used terms.
