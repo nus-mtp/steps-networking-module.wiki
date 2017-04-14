@@ -194,5 +194,10 @@ Key Tasks:
 ---
 # Summary
 ## Choices of images and icons:
+Most users have issues with the icon placed in the Event Picture. Most of them thought that it would enlarge the event picture instead of finding out more. This tells us that our selection of icons could be better and there are many ways of interpreting icons. Other than that icon, the rest of the images and icons are fitting. 
+
 ## Navigation:
+Navigation is a little unclear in some places as they are not as intuitive as we had thought, and some buttons are not obvious enough. Users get the hang of it after a while.
+
 ## Overall:
+Overall, users are able to complete their task with some prompt and help. This tells us that we can consider implementing tutorials or adding more documentation. 
