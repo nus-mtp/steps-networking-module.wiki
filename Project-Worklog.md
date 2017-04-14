@@ -7,6 +7,10 @@
 >    * Helping with Think Aloud Protocol and SUS test conduction.
 > 3. [Darryl](https://github.com/Vylantze) - 
 > 4. [Jean](https://github.com/JeanKoh) -
+>    * ~~Updating messageSocket to emit to sender Emails and disconnect when chat unmounted~~
+>      * [Pull Request #365](https://github.com/nus-mtp/steps-networking-module/issues/365)
+>    * Documentation.
+>    * Helping with Think Aloud Protocol and SUS test conduction.
 > 5. [Adam](https://github.com/Muhammad-Adam) -
 
 # Week 12
