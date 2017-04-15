@@ -112,7 +112,7 @@
 ### app
 Development folder. All application scripts are stored here.
 #### components: Folder for individual components such as `Events`, `Profile`, etc
-#### database: Folder for backend/model
+#### database: Folder for backend in client side
 #### resources: All css-related, images, fonts and styling features are stored here
 
 ### dist
@@ -123,6 +123,11 @@ Folder for diagrams and important user/developer documents.
 
 ### server
 Backend folder. All backend codes are stored here.
+#### database: Includes `Model`, `mongodbScripts`, `objectClasses`
+#### middleware: Includes authentication check script.
+#### passport: Folder for token generating scripts.
+#### routes: Folder for scripts that link between client side and server side.
+#### utils
 
 ### tests
-Folder to test all the object classes made
+Folder to test all the object classes made here.
