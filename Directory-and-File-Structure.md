@@ -2,6 +2,10 @@
 ```
 ├── app
 │   ├── components
+│   │   ├── auth
+│   │   │   ├── login.js
+│   │   │   ├── login.js
+│   │   │   ├── login.js
 │   │   ├── chat
 │   │   │   ├── chatView.js
 │   │   ├── event
