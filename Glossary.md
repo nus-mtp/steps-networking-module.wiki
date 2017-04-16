@@ -1,6 +1,7 @@
 #### A
 
 > * Active User: A User who is not blocked, banned or deleted from the system. (Also see User below)
+> * Activity: A general term which can refer to either an Event or Exhibition.
 > * Attendee: A User who has registered their attendance to a specific Event (Guest or Exhibitor).
 
 #### B
