@@ -11,7 +11,11 @@
 >    * ~~Setup Vagrant Environment.~~
 >    * Documentation.
 >    * ~~Helping with Think Aloud Protocol and SUS test conduction.~~
-> 3. [Darryl](https://github.com/Vylantze) - 
+> 3. [Darryl](https://github.com/Vylantze) -
+>    * ~~Updated Lint for chat~~
+>     * [Pull Request #346](https://github.com/nus-mtp/steps-networking-module/pull/346) 
+>    * ~~Updated client to handle disconnect when chat is dismounted~~
+>     * [Pull Request #368](https://github.com/nus-mtp/steps-networking-module/pull/368)
 > 4. [Jean](https://github.com/JeanKoh) -
 >    * ~~Updating messageSocket to emit to sender Emails and disconnect when chat unmounted~~
 >      * [Pull Request #368](https://github.com/nus-mtp/steps-networking-module/pull/368)
@@ -50,6 +54,13 @@
 >      * [Issue #295](https://github.com/nus-mtp/steps-networking-module/issues/295)
 >      * [Pull Request #296](https://github.com/nus-mtp/steps-networking-module/pull/296)
 > 3. [Darryl](https://github.com/Vylantze) - 
+>    * Combine the bUsers with the list of Chat users
+>      * [Pull Request #297](https://github.com/nus-mtp/steps-networking-module/pull/297)
+>    * Bug fixes
+>      * ~~Fixed the CSS bug for Firefox for chat.~~
+>        * [Pull Request #279](https://github.com/nus-mtp/steps-networking-module/pull/279)
+>      * ~~Fix empty list bug~~
+>        * [Pull Request #306](https://github.com/nus-mtp/steps-networking-module/pull/306)
 > 4. [Jean](https://github.com/JeanKoh) -
 >    * ~~Appended bookmarked users into return array in messageSocket~~
 >    * ~~Added authorization into messageSocket~~
@@ -85,6 +96,10 @@
 >    * ~~Neatened worklog format.~~
 >      * From [Revision](https://github.com/nus-mtp/steps-networking-module/wiki/Project-Worklog/fd68c3e26cd6f3745d52c091cdf6e5e5b622d34d) To [Revision](https://github.com/nus-mtp/steps-networking-module/wiki/Project-Worklog/b91b294d3d9404dbc9b96d982e2dfe927be9599a)
 > 3. [Darryl](https://github.com/Vylantze) - 
+>    * ~~Enable URLs to link to specific users in Chat~~
+>      * [Pull Request #249](https://github.com/nus-mtp/steps-networking-module/pull/249)
+>    * ~~Added socket.io for Chat in clint side~~
+>      * [Pull Request #250](https://github.com/nus-mtp/steps-networking-module/pull/250)
 > 4. [Jean](https://github.com/JeanKoh) - 
 >    * ~~Added socket.io server side for Messages.~~
 >      * [Pull Request #250](https://github.com/nus-mtp/steps-networking-module/pull/250)
@@ -113,6 +128,8 @@
 >      * [Issue #228](https://github.com/nus-mtp/steps-networking-module/issues/228) 
 >      * [Pull Request #230](https://github.com/nus-mtp/steps-networking-module/pull/230)
 > 3. [Darryl](https://github.com/Vylantze) - 
+>    * ~~Removed Event Map interactive feature~~ 
+>      * [Pull Request #216](https://github.com/nus-mtp/steps-networking-module/pull/216)
 > 4. [Jean](https://github.com/JeanKoh) - 
 >    * ~~Update Event Object class and Event routes.~~
 >    * ~~Updated test cases~~
