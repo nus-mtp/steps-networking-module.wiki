@@ -9,6 +9,7 @@
 >      * [Pull Request #346](https://github.com/nus-mtp/steps-networking-module/pull/346) 
 > 2. [Sean](https://github.com/Sean-Tay) - 
 >    * ~~Setup Vagrant Environment.~~
+>      * [Pull Request #364](https://github.com/nus-mtp/steps-networking-module/pull/364)
 >    * ~~Documentation.~~
 >    * ~~Helping with Think Aloud Protocol and SUS test conduction.~~
 > 3. [Darryl](https://github.com/Vylantze) -
