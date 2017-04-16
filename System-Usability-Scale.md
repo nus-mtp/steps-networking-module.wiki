@@ -6,3 +6,4 @@ Responses details can be found [here](https://docs.google.com/spreadsheets/d/1-o
 
 ## References
 [Usability](https://www.usability.gov/how-to-and-tools/methods/system-usability-scale.html)
+[Calculations](https://nus-mtp.github.io/1617/n5-usability.html)
