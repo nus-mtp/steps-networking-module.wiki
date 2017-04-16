@@ -13,13 +13,13 @@
 >    * ~~Helping with Think Aloud Protocol and SUS test conduction.~~
 > 3. [Darryl](https://github.com/Vylantze) -
 >    * ~~Updated Lint for chat~~
->     * [Pull Request #346](https://github.com/nus-mtp/steps-networking-module/pull/346) 
+>      * [Pull Request #346](https://github.com/nus-mtp/steps-networking-module/pull/346) 
 >    * ~~Updated client to handle disconnect when chat is dismounted~~
->     * [Pull Request #368](https://github.com/nus-mtp/steps-networking-module/pull/368)
+>      * [Pull Request #368](https://github.com/nus-mtp/steps-networking-module/pull/368)
 > 4. [Jean](https://github.com/JeanKoh) -
 >    * ~~Updating messageSocket to emit to sender Emails and disconnect when chat unmounted~~
 >      * [Pull Request #368](https://github.com/nus-mtp/steps-networking-module/pull/368)
->    * Documentation.
+>    * ~~Documentation~~
 >    * ~~Helping with Think Aloud Protocol and SUS test conduction.~~
 > 5. [Adam](https://github.com/Muhammad-Adam) -
 
@@ -63,9 +63,12 @@
 >        * [Pull Request #306](https://github.com/nus-mtp/steps-networking-module/pull/306)
 > 4. [Jean](https://github.com/JeanKoh) -
 >    * ~~Appended bookmarked users into return array in messageSocket~~
+>      * [Commit `7954831`](https://github.com/nus-mtp/steps-networking-module/pull/297/commits/79548315afc4f903fec07dcfbb324013f95903c2)
 >    * ~~Added authorization into messageSocket~~
+>      * [Pull Request #318](https://github.com/nus-mtp/steps-networking-module/pull/318)
 >    * ~~backend locking toggle for users who are exhibiting in an event~~
->    * Bug finding...
+>      * [pull Request #330](https://github.com/nus-mtp/steps-networking-module/pull/330)
+>    * ~~Bug finding... (testing)~~
 >    * ~~Poster making~~
 > 5. [Adam](https://github.com/Muhammad-Adam) -
 
